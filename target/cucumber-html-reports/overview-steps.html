@@ -1,0 +1,3171 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<title>Cucumber Reports  - Steps Overview</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+        <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation"     class="active" ><a href="overview-steps.html">Steps</a></li>
+        <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>my-cucumber-project</td>
+      <td>06 Aug 2025, 11:10</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+  </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Steps Statistics</h2>
+      <p>The following graph shows step statistics for this build. Below list is based on results.
+ step does not provide information about result then is not listed below.
+ Additionally @Before and @After are not counted because they are part of the scenarios, not steps.</p>
+  </div>
+</div>
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table id="tablesorter" class="stats-table table-hover">
+
+        <thead>
+          <tr class="header">
+            <th>Implementation</th>
+            <th>Occurrences</th>
+            <th>Average duration</th>
+            <th>Max duration</th>
+            <th>Total durations</th>
+            <th>Ratio</th>
+          </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.ask_your_que()</td>
+              <td>1</td>
+              <td class="duration" data-value="27640146800">27.640</td>
+              <td class="duration" data-value="27640146800">27.640</td>
+              <td class="duration" data-value="27640146800">27.640</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.clear_a_question()</td>
+              <td>1</td>
+              <td class="duration" data-value="465676400">0.465</td>
+              <td class="duration" data-value="465676400">0.465</td>
+              <td class="duration" data-value="465676400">0.465</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_choose_file_button()</td>
+              <td>1</td>
+              <td class="duration" data-value="10167453900">10.167</td>
+              <td class="duration" data-value="10167453900">10.167</td>
+              <td class="duration" data-value="10167453900">10.167</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_choose_file_button_to_edit_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="21272210300">21.272</td>
+              <td class="duration" data-value="21272210300">21.272</td>
+              <td class="duration" data-value="21272210300">21.272</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_click_on_eys_button_to_edit_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="2182224500">2.182</td>
+              <td class="duration" data-value="2182224500">2.182</td>
+              <td class="duration" data-value="2182224500">2.182</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_dms_for_version_check()</td>
+              <td>1</td>
+              <td class="duration" data-value="2089939200">2.089</td>
+              <td class="duration" data-value="2089939200">2.089</td>
+              <td class="duration" data-value="2089939200">2.089</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_doc()</td>
+              <td>1</td>
+              <td class="duration" data-value="18327412200">18.327</td>
+              <td class="duration" data-value="18327412200">18.327</td>
+              <td class="duration" data-value="18327412200">18.327</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_handbk_drpdwn()</td>
+              <td>1</td>
+              <td class="duration" data-value="2162979300">2.162</td>
+              <td class="duration" data-value="2162979300">2.162</td>
+              <td class="duration" data-value="2162979300">2.162</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_handbook_copiolot()</td>
+              <td>1</td>
+              <td class="duration" data-value="24312814500">24.312</td>
+              <td class="duration" data-value="24312814500">24.312</td>
+              <td class="duration" data-value="24312814500">24.312</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_handbook_faq()</td>
+              <td>1</td>
+              <td class="duration" data-value="24128528900">24.128</td>
+              <td class="duration" data-value="24128528900">24.128</td>
+              <td class="duration" data-value="24128528900">24.128</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_handbook_for_version_check()</td>
+              <td>1</td>
+              <td class="duration" data-value="2149308500">2.149</td>
+              <td class="duration" data-value="2149308500">2.149</td>
+              <td class="duration" data-value="2149308500">2.149</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_handbook_upload_file_for_edit_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="2177390600">2.177</td>
+              <td class="duration" data-value="2177390600">2.177</td>
+              <td class="duration" data-value="2177390600">2.177</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_hnabook_upload_button()</td>
+              <td>1</td>
+              <td class="duration" data-value="2230199900">2.230</td>
+              <td class="duration" data-value="2230199900">2.230</td>
+              <td class="duration" data-value="2230199900">2.230</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_home()</td>
+              <td>1</td>
+              <td class="duration" data-value="16067062100">16.067</td>
+              <td class="duration" data-value="16067062100">16.067</td>
+              <td class="duration" data-value="16067062100">16.067</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_home_for_version_controll()</td>
+              <td>1</td>
+              <td class="duration" data-value="15635248900">15.635</td>
+              <td class="duration" data-value="15635248900">15.635</td>
+              <td class="duration" data-value="15635248900">15.635</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_home_for_version_controll_file_edit()</td>
+              <td>1</td>
+              <td class="duration" data-value="15804882300">15.804</td>
+              <td class="duration" data-value="15804882300">15.804</td>
+              <td class="duration" data-value="15804882300">15.804</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_save_changes()</td>
+              <td>1</td>
+              <td class="duration" data-value="5126119500">5.126</td>
+              <td class="duration" data-value="5126119500">5.126</td>
+              <td class="duration" data-value="5126119500">5.126</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_submit_button()</td>
+              <td>1</td>
+              <td class="duration" data-value="2136931200">2.136</td>
+              <td class="duration" data-value="2136931200">2.136</td>
+              <td class="duration" data-value="2136931200">2.136</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_upload_button()</td>
+              <td>1</td>
+              <td class="duration" data-value="7104595900">7.104</td>
+              <td class="duration" data-value="7104595900">7.104</td>
+              <td class="duration" data-value="7104595900">7.104</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_upload_button_to_proceed()</td>
+              <td>1</td>
+              <td class="duration" data-value="5177811400">5.177</td>
+              <td class="duration" data-value="5177811400">5.177</td>
+              <td class="duration" data-value="5177811400">5.177</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_version_button_and_check_updated_version()</td>
+              <td>1</td>
+              <td class="duration" data-value="300494500">0.300</td>
+              <td class="duration" data-value="300494500">0.300</td>
+              <td class="duration" data-value="300494500">0.300</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_view_button()</td>
+              <td>1</td>
+              <td class="duration" data-value="10129130400">10.129</td>
+              <td class="duration" data-value="10129130400">10.129</td>
+              <td class="duration" data-value="10129130400">10.129</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_on_yes_button()</td>
+              <td>1</td>
+              <td class="duration" data-value="2145144100">2.145</td>
+              <td class="duration" data-value="2145144100">2.145</td>
+              <td class="duration" data-value="2145144100">2.145</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.click_the_copilot_icon()</td>
+              <td>1</td>
+              <td class="duration" data-value="2254366300">2.254</td>
+              <td class="duration" data-value="2254366300">2.254</td>
+              <td class="duration" data-value="2254366300">2.254</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.create_que_and_ans_and_proceed()</td>
+              <td>1</td>
+              <td class="duration" data-value="16504851100">16.504</td>
+              <td class="duration" data-value="16504851100">16.504</td>
+              <td class="duration" data-value="16504851100">16.504</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.created_que_and_ans_successfully()</td>
+              <td>1</td>
+              <td class="duration" data-value="1003000">0.001</td>
+              <td class="duration" data-value="1003000">0.001</td>
+              <td class="duration" data-value="1003000">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.dress_code_que()</td>
+              <td>1</td>
+              <td class="duration" data-value="13958597800">13.958</td>
+              <td class="duration" data-value="13958597800">13.958</td>
+              <td class="duration" data-value="13958597800">13.958</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.file_downloaded_successfully()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.file_uploaded_successfully()</td>
+              <td>1</td>
+              <td class="duration" data-value="48369700">0.048</td>
+              <td class="duration" data-value="48369700">0.048</td>
+              <td class="duration" data-value="48369700">0.048</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.file_viwed_successfully()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.fill_catagory_and_subcatagory()</td>
+              <td>1</td>
+              <td class="duration" data-value="15036132100">15.036</td>
+              <td class="duration" data-value="15036132100">15.036</td>
+              <td class="duration" data-value="15036132100">15.036</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.get_the_ans_string()</td>
+              <td>1</td>
+              <td class="duration" data-value="81331300">0.081</td>
+              <td class="duration" data-value="81331300">0.081</td>
+              <td class="duration" data-value="81331300">0.081</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.got_correct_ans()</td>
+              <td>1</td>
+              <td class="duration" data-value="2006696200">2.006</td>
+              <td class="duration" data-value="2006696200">2.006</td>
+              <td class="duration" data-value="2006696200">2.006</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.got_the_ans_related_to_dress_code_policy()</td>
+              <td>1</td>
+              <td class="duration" data-value="1011200">0.001</td>
+              <td class="duration" data-value="1011200">0.001</td>
+              <td class="duration" data-value="1011200">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.home_page()</td>
+              <td>1</td>
+              <td class="duration" data-value="19189597300">19.189</td>
+              <td class="duration" data-value="19189597300">19.189</td>
+              <td class="duration" data-value="19189597300">19.189</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.login_to_answer()</td>
+              <td>1</td>
+              <td class="duration" data-value="48661927800">48.661</td>
+              <td class="duration" data-value="48661927800">48.661</td>
+              <td class="duration" data-value="48661927800">48.661</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.login_to_download_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="22575450700">22.575</td>
+              <td class="duration" data-value="22575450700">22.575</td>
+              <td class="duration" data-value="22575450700">22.575</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.login_to_type_a_question()</td>
+              <td>1</td>
+              <td class="duration" data-value="22302859500">22.302</td>
+              <td class="duration" data-value="22302859500">22.302</td>
+              <td class="duration" data-value="22302859500">22.302</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.scroll_copilot()</td>
+              <td>1</td>
+              <td class="duration" data-value="2021469000">2.021</td>
+              <td class="duration" data-value="2021469000">2.021</td>
+              <td class="duration" data-value="2021469000">2.021</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.select_version()</td>
+              <td>1</td>
+              <td class="duration" data-value="5210850700">5.210</td>
+              <td class="duration" data-value="5210850700">5.210</td>
+              <td class="duration" data-value="5210850700">5.210</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.send_button()</td>
+              <td>1</td>
+              <td class="duration" data-value="27670729900">27.670</td>
+              <td class="duration" data-value="27670729900">27.670</td>
+              <td class="duration" data-value="27670729900">27.670</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.submit_a_que()</td>
+              <td>1</td>
+              <td class="duration" data-value="10142341300">10.142</td>
+              <td class="duration" data-value="10142341300">10.142</td>
+              <td class="duration" data-value="10142341300">10.142</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.submit_button_clicked_successfully()</td>
+              <td>1</td>
+              <td class="duration" data-value="1037300">0.001</td>
+              <td class="duration" data-value="1037300">0.001</td>
+              <td class="duration" data-value="1037300">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.successfully_checked_version()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.successfully_done_this_step()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.type_a_que()</td>
+              <td>1</td>
+              <td class="duration" data-value="4325480000">4.325</td>
+              <td class="duration" data-value="4325480000">4.325</td>
+              <td class="duration" data-value="4325480000">4.325</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.type_a_question()</td>
+              <td>1</td>
+              <td class="duration" data-value="8432478400">8.432</td>
+              <td class="duration" data-value="8432478400">8.432</td>
+              <td class="duration" data-value="8432478400">8.432</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.typed_question_cleared_successfully()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.user_entered_question_successfully()</td>
+              <td>1</td>
+              <td class="duration" data-value="1006500">0.001</td>
+              <td class="duration" data-value="1006500">0.001</td>
+              <td class="duration" data-value="1006500">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.user_is_able_to_access_handbook()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HandbookTest.welcom_message_is_displayed()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HelpTour.check_all_flow_on_collabpro_production()</td>
+              <td>1</td>
+              <td class="duration" data-value="12734393900">12.734</td>
+              <td class="duration" data-value="12734393900">12.734</td>
+              <td class="duration" data-value="12734393900">12.734</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HelpTour.check_all_flow_on_managment_production()</td>
+              <td>1</td>
+              <td class="duration" data-value="14640054100">14.640</td>
+              <td class="duration" data-value="14640054100">14.640</td>
+              <td class="duration" data-value="14640054100">14.640</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HelpTour.check_all_flow_on_setupwizzard_production()</td>
+              <td>1</td>
+              <td class="duration" data-value="10492738200">10.492</td>
+              <td class="duration" data-value="10492738200">10.492</td>
+              <td class="duration" data-value="10492738200">10.492</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HelpTour.click_on_collapro_to_check_helptour_production()</td>
+              <td>1</td>
+              <td class="duration" data-value="7561419100">7.561</td>
+              <td class="duration" data-value="7561419100">7.561</td>
+              <td class="duration" data-value="7561419100">7.561</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HelpTour.click_on_managment_production()</td>
+              <td>1</td>
+              <td class="duration" data-value="6365087800">6.365</td>
+              <td class="duration" data-value="6365087800">6.365</td>
+              <td class="duration" data-value="6365087800">6.365</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HelpTour.click_on_setupwizard_to_check_helptour_production()</td>
+              <td>1</td>
+              <td class="duration" data-value="9472721800">9.472</td>
+              <td class="duration" data-value="9472721800">9.472</td>
+              <td class="duration" data-value="9472721800">9.472</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HelpTour.help_tour_working_in_production()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.HelpTour.subscriber_login_for_help_tour_production()</td>
+              <td>1</td>
+              <td class="duration" data-value="15553631300">15.553</td>
+              <td class="duration" data-value="15553631300">15.553</td>
+              <td class="duration" data-value="15553631300">15.553</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.ScreenshotHook.afterScenario(io.cucumber.java.Scenario)</td>
+              <td>110</td>
+              <td class="duration" data-value="1172113044">1.172</td>
+              <td class="duration" data-value="1172113044">1.517</td>
+              <td class="duration" data-value="128932434900">2:8.932</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.ScreenshotHook.beforeScenario(io.cucumber.java.Scenario)</td>
+              <td>110</td>
+              <td class="duration" data-value="954839006">0.954</td>
+              <td class="duration" data-value="954839006">2.854</td>
+              <td class="duration" data-value="105032290700">1:45.032</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.Click_on_my_task_whatsup()</td>
+              <td>1</td>
+              <td class="duration" data-value="10116716800">10.116</td>
+              <td class="duration" data-value="10116716800">10.116</td>
+              <td class="duration" data-value="10116716800">10.116</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.check_err_msg1()</td>
+              <td>1</td>
+              <td class="duration" data-value="69468100">0.069</td>
+              <td class="duration" data-value="69468100">0.069</td>
+              <td class="duration" data-value="69468100">0.069</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.check_err_msg_in_camp_email_screen()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.check_err_msg_in_camp_lead_screen()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.check_err_msg_in_camp_main_screen()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.click_complete_button_in_cam_main_screen()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.click_complete_button_in_email_screen()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.click_on_complete_whatsup()</td>
+              <td>1</td>
+              <td class="duration" data-value="84358196100">1:24.358</td>
+              <td class="duration" data-value="84358196100">1:24.358</td>
+              <td class="duration" data-value="84358196100">1:24.358</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.click_on_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="4168182800">4.168</td>
+              <td class="duration" data-value="4168182800">4.168</td>
+              <td class="duration" data-value="4168182800">4.168</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.click_proceed_button()</td>
+              <td>1</td>
+              <td class="duration" data-value="2086075500">2.086</td>
+              <td class="duration" data-value="2086075500">2.086</td>
+              <td class="duration" data-value="2086075500">2.086</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.click_proceed_button_in_lead_screen()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.fill_the_form_for_lead_managment()</td>
+              <td>1</td>
+              <td class="duration" data-value="98971097000">1:38.971</td>
+              <td class="duration" data-value="98971097000">1:38.971</td>
+              <td class="duration" data-value="98971097000">1:38.971</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.login_and_submit_cmp_form_without_adding_any_content()</td>
+              <td>1</td>
+              <td class="duration" data-value="16350261800">16.350</td>
+              <td class="duration" data-value="16350261800">16.350</td>
+              <td class="duration" data-value="16350261800">16.350</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.login_and_submit_cmp_form_without_adding_any_content_in_camp_email_screen()</td>
+              <td>1</td>
+              <td class="duration" data-value="22655470400">22.655</td>
+              <td class="duration" data-value="22655470400">22.655</td>
+              <td class="duration" data-value="22655470400">22.655</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.login_and_submit_cmp_form_without_adding_any_lead_in_lead_screen()</td>
+              <td>1</td>
+              <td class="duration" data-value="22969779600">22.969</td>
+              <td class="duration" data-value="22969779600">22.969</td>
+              <td class="duration" data-value="22969779600">22.969</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.login_and_submit_cmp_main_screen_without_feeling_mandatory_fields()</td>
+              <td>1</td>
+              <td class="duration" data-value="23414377100">23.414</td>
+              <td class="duration" data-value="23414377100">23.414</td>
+              <td class="duration" data-value="23414377100">23.414</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.login_for_campaign_managment_whatsup()</td>
+              <td>1</td>
+              <td class="duration" data-value="12000377300">12.000</td>
+              <td class="duration" data-value="12000377300">12.000</td>
+              <td class="duration" data-value="12000377300">12.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.login_for_content_creation_video()</td>
+              <td>1</td>
+              <td class="duration" data-value="13607760900">13.607</td>
+              <td class="duration" data-value="13607760900">13.607</td>
+              <td class="duration" data-value="13607760900">13.607</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.successfully_completed_campaign_managment_whatup()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.campaignManagment.successfully_created_lead_managment_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="10009212100">10.009</td>
+              <td class="duration" data-value="10009212100">10.009</td>
+              <td class="duration" data-value="10009212100">10.009</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.Verify_number_of_successfull_n_failed_rows()</td>
+              <td>1</td>
+              <td class="duration" data-value="4427864100">4.427</td>
+              <td class="duration" data-value="4427864100">4.427</td>
+              <td class="duration" data-value="4427864100">4.427</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.Verify_number_of_successfull_n_failed_rows_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="4499342700">4.499</td>
+              <td class="duration" data-value="4499342700">4.499</td>
+              <td class="duration" data-value="4499342700">4.499</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.check_uploaded_bulk_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="4343179600">4.343</td>
+              <td class="duration" data-value="4343179600">4.343</td>
+              <td class="duration" data-value="4343179600">4.343</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.check_uploaded_bulk_file_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="4299936400">4.299</td>
+              <td class="duration" data-value="4299936400">4.299</td>
+              <td class="duration" data-value="4299936400">4.299</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.check_uploaded_bulk_file_task_in_my_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="38175720800">38.175</td>
+              <td class="duration" data-value="38175720800">38.175</td>
+              <td class="duration" data-value="38175720800">38.175</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.check_uploaded_bulk_file_task_in_my_task_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="30507299900">30.507</td>
+              <td class="duration" data-value="30507299900">30.507</td>
+              <td class="duration" data-value="30507299900">30.507</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.click_on_download_sheet()</td>
+              <td>1</td>
+              <td class="duration" data-value="12316965200">12.316</td>
+              <td class="duration" data-value="12316965200">12.316</td>
+              <td class="duration" data-value="12316965200">12.316</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.click_on_download_sheet_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="12337379100">12.337</td>
+              <td class="duration" data-value="12337379100">12.337</td>
+              <td class="duration" data-value="12337379100">12.337</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.click_on_upload_feeled_sheet()</td>
+              <td>1</td>
+              <td class="duration" data-value="44665105600">44.665</td>
+              <td class="duration" data-value="44665105600">44.665</td>
+              <td class="duration" data-value="44665105600">44.665</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.click_on_upload_feeled_sheet_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="52614498300">52.614</td>
+              <td class="duration" data-value="52614498300">52.614</td>
+              <td class="duration" data-value="52614498300">52.614</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.empty_template_shold_be_failed_to_upload()</td>
+              <td>1</td>
+              <td class="duration" data-value="22600848300">22.600</td>
+              <td class="duration" data-value="22600848300">22.600</td>
+              <td class="duration" data-value="22600848300">22.600</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.invalid_sheet_name_template_should_be_failed_to_upload()</td>
+              <td>1</td>
+              <td class="duration" data-value="22514871900">22.514</td>
+              <td class="duration" data-value="22514871900">22.514</td>
+              <td class="duration" data-value="22514871900">22.514</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.login_for_bulk_upload_csv_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="21177843600">21.177</td>
+              <td class="duration" data-value="21177843600">21.177</td>
+              <td class="duration" data-value="21177843600">21.177</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.login_for_bulk_upload_csv_file_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="24239941000">24.239</td>
+              <td class="duration" data-value="24239941000">24.239</td>
+              <td class="duration" data-value="24239941000">24.239</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.login_for_bulk_upload_template_download()</td>
+              <td>1</td>
+              <td class="duration" data-value="21420676200">21.420</td>
+              <td class="duration" data-value="21420676200">21.420</td>
+              <td class="duration" data-value="21420676200">21.420</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.login_for_bulk_upload_template_download_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="24299578600">24.299</td>
+              <td class="duration" data-value="24299578600">24.299</td>
+              <td class="duration" data-value="24299578600">24.299</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.login_n_check_number_of_successfull_n_failed_rows()</td>
+              <td>1</td>
+              <td class="duration" data-value="23257211900">23.257</td>
+              <td class="duration" data-value="23257211900">23.257</td>
+              <td class="duration" data-value="23257211900">23.257</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.login_n_check_number_of_successfull_n_failed_rows_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="35874611500">35.874</td>
+              <td class="duration" data-value="35874611500">35.874</td>
+              <td class="duration" data-value="35874611500">35.874</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.login_to_check_empty_template_upload_should_fail()</td>
+              <td>1</td>
+              <td class="duration" data-value="21562618300">21.562</td>
+              <td class="duration" data-value="21562618300">21.562</td>
+              <td class="duration" data-value="21562618300">21.562</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.login_to_check_invalid_excel_sheet_name_template_upload_fail()</td>
+              <td>1</td>
+              <td class="duration" data-value="21725816800">21.725</td>
+              <td class="duration" data-value="21725816800">21.725</td>
+              <td class="duration" data-value="21725816800">21.725</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.login_to_check_uploaded_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="29722155500">29.722</td>
+              <td class="duration" data-value="29722155500">29.722</td>
+              <td class="duration" data-value="29722155500">29.722</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.login_to_check_uploaded_file_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="35471191700">35.471</td>
+              <td class="duration" data-value="35471191700">35.471</td>
+              <td class="duration" data-value="35471191700">35.471</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.login_to_check_uploaded_file_task_in_my_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="22604601200">22.604</td>
+              <td class="duration" data-value="22604601200">22.604</td>
+              <td class="duration" data-value="22604601200">22.604</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.collabprosmartsalesbulkupload.login_to_check_uploaded_file_task_in_my_task_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="22526890600">22.526</td>
+              <td class="duration" data-value="22526890600">22.526</td>
+              <td class="duration" data-value="22526890600">22.526</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentGenerationexstinguser.Approve_and_proceed_the_content_generation_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="12501039000">12.501</td>
+              <td class="duration" data-value="12501039000">12.501</td>
+              <td class="duration" data-value="12501039000">12.501</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentGenerationexstinguser.Click_on_content_generation()</td>
+              <td>1</td>
+              <td class="duration" data-value="10171002500">10.171</td>
+              <td class="duration" data-value="10171002500">10.171</td>
+              <td class="duration" data-value="10171002500">10.171</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentGenerationexstinguser.Click_on_my_task_for_content_generation()</td>
+              <td>1</td>
+              <td class="duration" data-value="10171253400">10.171</td>
+              <td class="duration" data-value="10171253400">10.171</td>
+              <td class="duration" data-value="10171253400">10.171</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentGenerationexstinguser.fill_up_the_content_generation_form()</td>
+              <td>1</td>
+              <td class="duration" data-value="125670106300">2:5.670</td>
+              <td class="duration" data-value="125670106300">2:5.670</td>
+              <td class="duration" data-value="125670106300">2:5.670</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentGenerationexstinguser.level_one_login_for_content_generation_task_approval()</td>
+              <td>1</td>
+              <td class="duration" data-value="20638574900">20.638</td>
+              <td class="duration" data-value="20638574900">20.638</td>
+              <td class="duration" data-value="20638574900">20.638</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentGenerationexstinguser.level_two_login_for_content_generation()</td>
+              <td>1</td>
+              <td class="duration" data-value="23042756300">23.042</td>
+              <td class="duration" data-value="23042756300">23.042</td>
+              <td class="duration" data-value="23042756300">23.042</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentGenerationexstinguser.successfully_approved_content_generation_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentGenerationexstinguser.successfully_created_content_generation()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentcreationVideo.Click_on_my_task_for_video_creation()</td>
+              <td>1</td>
+              <td class="duration" data-value="18440498600">18.440</td>
+              <td class="duration" data-value="18440498600">18.440</td>
+              <td class="duration" data-value="18440498600">18.440</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentcreationVideo.click_on_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="2169452400">2.169</td>
+              <td class="duration" data-value="2169452400">2.169</td>
+              <td class="duration" data-value="2169452400">2.169</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentcreationVideo.fill_the_form_for_lead_managment()</td>
+              <td>1</td>
+              <td class="duration" data-value="83513651100">1:23.513</td>
+              <td class="duration" data-value="83513651100">1:23.513</td>
+              <td class="duration" data-value="83513651100">1:23.513</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentcreationVideo.login_for_content_creation_video()</td>
+              <td>1</td>
+              <td class="duration" data-value="12115475800">12.115</td>
+              <td class="duration" data-value="12115475800">12.115</td>
+              <td class="duration" data-value="12115475800">12.115</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentcreationVideo.login_for_content_creation_video_to_check_my_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="72759226000">1:12.759</td>
+              <td class="duration" data-value="72759226000">1:12.759</td>
+              <td class="duration" data-value="72759226000">1:12.759</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.contentcreationVideo.successfully_created_lead_managment_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="60002517300">1:0.002</td>
+              <td class="duration" data-value="60002517300">1:0.002</td>
+              <td class="duration" data-value="60002517300">1:0.002</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.Deepa_login_for_copilot_completed_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="16587497200">16.587</td>
+              <td class="duration" data-value="16587497200">16.587</td>
+              <td class="duration" data-value="16587497200">16.587</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.check_answer_got()</td>
+              <td>1</td>
+              <td class="duration" data-value="1277760600">1.277</td>
+              <td class="duration" data-value="1277760600">1.277</td>
+              <td class="duration" data-value="1277760600">1.277</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.check_answer_got_for_Deepa_completed_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="67175401200">1:7.175</td>
+              <td class="duration" data-value="67175401200">1:7.175</td>
+              <td class="duration" data-value="67175401200">1:7.175</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.check_answer_got_for_handbook()</td>
+              <td>1</td>
+              <td class="duration" data-value="91177600">0.091</td>
+              <td class="duration" data-value="91177600">0.091</td>
+              <td class="duration" data-value="91177600">0.091</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.check_answer_got_for_handbook_second_que()</td>
+              <td>1</td>
+              <td class="duration" data-value="90093500">0.090</td>
+              <td class="duration" data-value="90093500">0.090</td>
+              <td class="duration" data-value="90093500">0.090</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.check_answer_got_for_inprogress_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="359313566200">5:59.313</td>
+              <td class="duration" data-value="359313566200">5:59.313</td>
+              <td class="duration" data-value="359313566200">5:59.313</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.click_on_copilot_button()</td>
+              <td>1</td>
+              <td class="duration" data-value="2288068900">2.288</td>
+              <td class="duration" data-value="2288068900">2.288</td>
+              <td class="duration" data-value="2288068900">2.288</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.click_on_copilot_button_for_completed_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="2177780800">2.177</td>
+              <td class="duration" data-value="2177780800">2.177</td>
+              <td class="duration" data-value="2177780800">2.177</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.click_on_copilot_button_for_inprogress_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="2186662100">2.186</td>
+              <td class="duration" data-value="2186662100">2.186</td>
+              <td class="duration" data-value="2186662100">2.186</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.click_on_copilot_for_handbook_questionning()</td>
+              <td>1</td>
+              <td class="duration" data-value="2201332600">2.201</td>
+              <td class="duration" data-value="2201332600">2.201</td>
+              <td class="duration" data-value="2201332600">2.201</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.click_on_copilot_for_handbook_second_questionning()</td>
+              <td>1</td>
+              <td class="duration" data-value="2157591800">2.157</td>
+              <td class="duration" data-value="2157591800">2.157</td>
+              <td class="duration" data-value="2157591800">2.157</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.login_for_copilot_inprogress_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="15452832000">15.452</td>
+              <td class="duration" data-value="15452832000">15.452</td>
+              <td class="duration" data-value="15452832000">15.452</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.login_for_copilot_questioning()</td>
+              <td>1</td>
+              <td class="duration" data-value="15555880600">15.555</td>
+              <td class="duration" data-value="15555880600">15.555</td>
+              <td class="duration" data-value="15555880600">15.555</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.login_for_handbook_questioning()</td>
+              <td>1</td>
+              <td class="duration" data-value="16464932000">16.464</td>
+              <td class="duration" data-value="16464932000">16.464</td>
+              <td class="duration" data-value="16464932000">16.464</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.login_for_handbook_second_questioning()</td>
+              <td>1</td>
+              <td class="duration" data-value="16900570600">16.900</td>
+              <td class="duration" data-value="16900570600">16.900</td>
+              <td class="duration" data-value="16900570600">16.900</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.select_collabpro_from_copilot_for_completed_task_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="2126247700">2.126</td>
+              <td class="duration" data-value="2126247700">2.126</td>
+              <td class="duration" data-value="2126247700">2.126</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.select_collabpro_from_copilot_for_inprogress_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="2125178200">2.125</td>
+              <td class="duration" data-value="2125178200">2.125</td>
+              <td class="duration" data-value="2125178200">2.125</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.select_collabpro_from_copilot_questionning()</td>
+              <td>1</td>
+              <td class="duration" data-value="2210168600">2.210</td>
+              <td class="duration" data-value="2210168600">2.210</td>
+              <td class="duration" data-value="2210168600">2.210</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.select_handbook_from_copilot_questionning()</td>
+              <td>1</td>
+              <td class="duration" data-value="2150498300">2.150</td>
+              <td class="duration" data-value="2150498300">2.150</td>
+              <td class="duration" data-value="2150498300">2.150</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.select_handbook_from_copilot_second_questionning()</td>
+              <td>1</td>
+              <td class="duration" data-value="2133276500">2.133</td>
+              <td class="duration" data-value="2133276500">2.133</td>
+              <td class="duration" data-value="2133276500">2.133</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.type_your_collabpro_question()</td>
+              <td>1</td>
+              <td class="duration" data-value="22257809100">22.257</td>
+              <td class="duration" data-value="22257809100">22.257</td>
+              <td class="duration" data-value="22257809100">22.257</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.type_your_collabpro_question_display_Deepa_completed_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="22232643900">22.232</td>
+              <td class="duration" data-value="22232643900">22.232</td>
+              <td class="duration" data-value="22232643900">22.232</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.type_your_collabpro_question_display_inprogress_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="22188072100">22.188</td>
+              <td class="duration" data-value="22188072100">22.188</td>
+              <td class="duration" data-value="22188072100">22.188</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.type_your_handbook_question()</td>
+              <td>1</td>
+              <td class="duration" data-value="27377600800">27.377</td>
+              <td class="duration" data-value="27377600800">27.377</td>
+              <td class="duration" data-value="27377600800">27.377</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.copilotTest.type_your_handbook_second_question()</td>
+              <td>1</td>
+              <td class="duration" data-value="27232961800">27.232</td>
+              <td class="duration" data-value="27232961800">27.232</td>
+              <td class="duration" data-value="27232961800">27.232</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.And_click_on_delete_icon()</td>
+              <td>1</td>
+              <td class="duration" data-value="4320515900">4.320</td>
+              <td class="duration" data-value="4320515900">4.320</td>
+              <td class="duration" data-value="4320515900">4.320</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.Approver_login_to_reject_chat_faq()</td>
+              <td>1</td>
+              <td class="duration" data-value="20090026600">20.090</td>
+              <td class="duration" data-value="20090026600">20.090</td>
+              <td class="duration" data-value="20090026600">20.090</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_add_new_btn()</td>
+              <td>1</td>
+              <td class="duration" data-value="15345099500">15.345</td>
+              <td class="duration" data-value="15345099500">15.345</td>
+              <td class="duration" data-value="15345099500">15.345</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_chat_genie_to_check_add_new_btn()</td>
+              <td>1</td>
+              <td class="duration" data-value="2168314600">2.168</td>
+              <td class="duration" data-value="2168314600">2.168</td>
+              <td class="duration" data-value="2168314600">2.168</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_chatgenie_to_chk_cls_btn()</td>
+              <td>1</td>
+              <td class="duration" data-value="2133181700">2.133</td>
+              <td class="duration" data-value="2133181700">2.133</td>
+              <td class="duration" data-value="2133181700">2.133</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_my_task_to_refuse_chatque()</td>
+              <td>1</td>
+              <td class="duration" data-value="10201508000">10.201</td>
+              <td class="duration" data-value="10201508000">10.201</td>
+              <td class="duration" data-value="10201508000">10.201</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_my_task_to_revise()</td>
+              <td>1</td>
+              <td class="duration" data-value="10194332400">10.194</td>
+              <td class="duration" data-value="10194332400">10.194</td>
+              <td class="duration" data-value="10194332400">10.194</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_chatGenie_button()</td>
+              <td>1</td>
+              <td class="duration" data-value="2140339300">2.140</td>
+              <td class="duration" data-value="2140339300">2.140</td>
+              <td class="duration" data-value="2140339300">2.140</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_chat_genie_to_check_err_msg()</td>
+              <td>1</td>
+              <td class="duration" data-value="2117455200">2.117</td>
+              <td class="duration" data-value="2117455200">2.117</td>
+              <td class="duration" data-value="2117455200">2.117</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_chatgenie_to_check_faq()</td>
+              <td>1</td>
+              <td class="duration" data-value="2166634000">2.166</td>
+              <td class="duration" data-value="2166634000">2.166</td>
+              <td class="duration" data-value="2166634000">2.166</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_chatlogin_to_copy_code()</td>
+              <td>1</td>
+              <td class="duration" data-value="2104231200">2.104</td>
+              <td class="duration" data-value="2104231200">2.104</td>
+              <td class="duration" data-value="2104231200">2.104</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_close_btn()</td>
+              <td>1</td>
+              <td class="duration" data-value="2096025600">2.096</td>
+              <td class="duration" data-value="2096025600">2.096</td>
+              <td class="duration" data-value="2096025600">2.096</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_copy_code()</td>
+              <td>1</td>
+              <td class="duration" data-value="2153860000">2.153</td>
+              <td class="duration" data-value="2153860000">2.153</td>
+              <td class="duration" data-value="2153860000">2.153</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_dms()</td>
+              <td>1</td>
+              <td class="duration" data-value="2228087400">2.228</td>
+              <td class="duration" data-value="2228087400">2.228</td>
+              <td class="duration" data-value="2228087400">2.228</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_dms_to_delete_chat_faq()</td>
+              <td>1</td>
+              <td class="duration" data-value="2122115300">2.122</td>
+              <td class="duration" data-value="2122115300">2.122</td>
+              <td class="duration" data-value="2122115300">2.122</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_dms_to_download_chat_faq()</td>
+              <td>1</td>
+              <td class="duration" data-value="2136011500">2.136</td>
+              <td class="duration" data-value="2136011500">2.136</td>
+              <td class="duration" data-value="2136011500">2.136</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_download_button_to_download_chatfaq()</td>
+              <td>1</td>
+              <td class="duration" data-value="2232080400">2.232</td>
+              <td class="duration" data-value="2232080400">2.232</td>
+              <td class="duration" data-value="2232080400">2.232</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_make_a_wish_icon()</td>
+              <td>1</td>
+              <td class="duration" data-value="2154734600">2.154</td>
+              <td class="duration" data-value="2154734600">2.154</td>
+              <td class="duration" data-value="2154734600">2.154</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_make_a_wish_icon_to_check_link()</td>
+              <td>1</td>
+              <td class="duration" data-value="2175873800">2.175</td>
+              <td class="duration" data-value="2175873800">2.175</td>
+              <td class="duration" data-value="2175873800">2.175</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_make_a_wish_icon_to_check_without_que_mark()</td>
+              <td>1</td>
+              <td class="duration" data-value="2120212200">2.120</td>
+              <td class="duration" data-value="2120212200">2.120</td>
+              <td class="duration" data-value="2120212200">2.120</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_my_task_to_check_revised_que()</td>
+              <td>1</td>
+              <td class="duration" data-value="20151183100">20.151</td>
+              <td class="duration" data-value="20151183100">20.151</td>
+              <td class="duration" data-value="20151183100">20.151</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_proceed_button_in_chat_genie_form()</td>
+              <td>1</td>
+              <td class="duration" data-value="5091019100">5.091</td>
+              <td class="duration" data-value="5091019100">5.091</td>
+              <td class="duration" data-value="5091019100">5.091</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_setup_wizard_for_chatgenie()</td>
+              <td>1</td>
+              <td class="duration" data-value="2121923000">2.121</td>
+              <td class="duration" data-value="2121923000">2.121</td>
+              <td class="duration" data-value="2121923000">2.121</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_on_view_button_to_check_faq()</td>
+              <td>1</td>
+              <td class="duration" data-value="2199939800">2.199</td>
+              <td class="duration" data-value="2199939800">2.199</td>
+              <td class="duration" data-value="2199939800">2.199</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.click_the_link()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.create_QueAns_for_chatGenie()</td>
+              <td>1</td>
+              <td class="duration" data-value="8757261500">8.757</td>
+              <td class="duration" data-value="8757261500">8.757</td>
+              <td class="duration" data-value="8757261500">8.757</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.deleberately_dont_select_sub_cat_field()</td>
+              <td>1</td>
+              <td class="duration" data-value="15411767300">15.411</td>
+              <td class="duration" data-value="15411767300">15.411</td>
+              <td class="duration" data-value="15411767300">15.411</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.level_one_user_click_on_my_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="10124321500">10.124</td>
+              <td class="duration" data-value="10124321500">10.124</td>
+              <td class="duration" data-value="10124321500">10.124</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.level_one_user_will_approve_the_faq_by_level_two_user()</td>
+              <td>1</td>
+              <td class="duration" data-value="14133468000">14.133</td>
+              <td class="duration" data-value="14133468000">14.133</td>
+              <td class="duration" data-value="14133468000">14.133</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.login_for_approving_queAns_chatgenie()</td>
+              <td>1</td>
+              <td class="duration" data-value="20801089600">20.801</td>
+              <td class="duration" data-value="20801089600">20.801</td>
+              <td class="duration" data-value="20801089600">20.801</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.login_for_chatgenie()</td>
+              <td>1</td>
+              <td class="duration" data-value="11947833100">11.947</td>
+              <td class="duration" data-value="11947833100">11.947</td>
+              <td class="duration" data-value="11947833100">11.947</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.login_for_creating_queAns_chatgenie()</td>
+              <td>1</td>
+              <td class="duration" data-value="11820782100">11.820</td>
+              <td class="duration" data-value="11820782100">11.820</td>
+              <td class="duration" data-value="11820782100">11.820</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.login_to_chech_faq_in_dms()</td>
+              <td>1</td>
+              <td class="duration" data-value="191720677600">3:11.720</td>
+              <td class="duration" data-value="191720677600">3:11.720</td>
+              <td class="duration" data-value="191720677600">3:11.720</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.login_to_check_add_new_clickable()</td>
+              <td>1</td>
+              <td class="duration" data-value="12142777200">12.142</td>
+              <td class="duration" data-value="12142777200">12.142</td>
+              <td class="duration" data-value="12142777200">12.142</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.login_to_check_close_btn_working()</td>
+              <td>1</td>
+              <td class="duration" data-value="11595432000">11.595</td>
+              <td class="duration" data-value="11595432000">11.595</td>
+              <td class="duration" data-value="11595432000">11.595</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.login_to_check_error_msg_when_sub_cat_not_filled()</td>
+              <td>1</td>
+              <td class="duration" data-value="15677808900">15.677</td>
+              <td class="duration" data-value="15677808900">15.677</td>
+              <td class="duration" data-value="15677808900">15.677</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.login_to_check_revised_que_in_my_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="11855483400">11.855</td>
+              <td class="duration" data-value="11855483400">11.855</td>
+              <td class="duration" data-value="11855483400">11.855</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.login_to_delete_chatfaq_from_dms()</td>
+              <td>1</td>
+              <td class="duration" data-value="15875235100">15.875</td>
+              <td class="duration" data-value="15875235100">15.875</td>
+              <td class="duration" data-value="15875235100">15.875</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.login_to_download_created_chatfaq()</td>
+              <td>1</td>
+              <td class="duration" data-value="15777823100">15.777</td>
+              <td class="duration" data-value="15777823100">15.777</td>
+              <td class="duration" data-value="15777823100">15.777</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.login_to_revise_a_chat_faq()</td>
+              <td>1</td>
+              <td class="duration" data-value="19690361900">19.690</td>
+              <td class="duration" data-value="19690361900">19.690</td>
+              <td class="duration" data-value="19690361900">19.690</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.reject_the_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="638600">0.000</td>
+              <td class="duration" data-value="638600">0.000</td>
+              <td class="duration" data-value="638600">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.revise_the_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="16430840800">16.430</td>
+              <td class="duration" data-value="16430840800">16.430</td>
+              <td class="duration" data-value="16430840800">16.430</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.select_chatgenie_from_dms()</td>
+              <td>1</td>
+              <td class="duration" data-value="2139810700">2.139</td>
+              <td class="duration" data-value="2139810700">2.139</td>
+              <td class="duration" data-value="2139810700">2.139</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.select_chatgenie_to_download_the_chatfaq()</td>
+              <td>1</td>
+              <td class="duration" data-value="2155258800">2.155</td>
+              <td class="duration" data-value="2155258800">2.155</td>
+              <td class="duration" data-value="2155258800">2.155</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.select_reject_dropdown()</td>
+              <td>1</td>
+              <td class="duration" data-value="14020603100">14.020</td>
+              <td class="duration" data-value="14020603100">14.020</td>
+              <td class="duration" data-value="14020603100">14.020</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.send_back_revised_task_for_approval()</td>
+              <td>1</td>
+              <td class="duration" data-value="11411028700">11.411</td>
+              <td class="duration" data-value="11411028700">11.411</td>
+              <td class="duration" data-value="11411028700">11.411</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.successfully_checked_the_err_msg()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.successfully_copied_chatgenie_code()</td>
+              <td>1</td>
+              <td class="duration" data-value="1006700">0.001</td>
+              <td class="duration" data-value="1006700">0.001</td>
+              <td class="duration" data-value="1006700">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.successfully_created_chatgenie_QueAns()</td>
+              <td>1</td>
+              <td class="duration" data-value="633500">0.000</td>
+              <td class="duration" data-value="633500">0.000</td>
+              <td class="duration" data-value="633500">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.successfully_downloaded_the_chatfaq()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.successfully_verified_the_ans()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.successfully_verified_the_ans_for_without_que_mark()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.successfully_verified_the_link()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.successfully_viewd_created_faq_in_DMS()</td>
+              <td>1</td>
+              <td class="duration" data-value="973000">0.000</td>
+              <td class="duration" data-value="973000">0.000</td>
+              <td class="duration" data-value="973000">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.type_your_que_in_input_box()</td>
+              <td>1</td>
+              <td class="duration" data-value="24194041600">24.194</td>
+              <td class="duration" data-value="24194041600">24.194</td>
+              <td class="duration" data-value="24194041600">24.194</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.type_your_que_in_input_box_to_check_link()</td>
+              <td>1</td>
+              <td class="duration" data-value="22396169800">22.396</td>
+              <td class="duration" data-value="22396169800">22.396</td>
+              <td class="duration" data-value="22396169800">22.396</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.type_your_que_without_que_mark_in_input_box()</td>
+              <td>1</td>
+              <td class="duration" data-value="24323679100">24.323</td>
+              <td class="duration" data-value="24323679100">24.323</td>
+              <td class="duration" data-value="24323679100">24.323</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.user_login_to_ask_que_in_chatgenie_copilot()</td>
+              <td>1</td>
+              <td class="duration" data-value="11951716500">11.951</td>
+              <td class="duration" data-value="11951716500">11.951</td>
+              <td class="duration" data-value="11951716500">11.951</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.user_login_to_ask_que_without_que_mark_in_chatgenie_copilot()</td>
+              <td>1</td>
+              <td class="duration" data-value="11507062000">11.507</td>
+              <td class="duration" data-value="11507062000">11.507</td>
+              <td class="duration" data-value="11507062000">11.507</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.user_login_to_verify_link_in_chatgenie_copilot()</td>
+              <td>1</td>
+              <td class="duration" data-value="14929755400">14.929</td>
+              <td class="duration" data-value="14929755400">14.929</td>
+              <td class="duration" data-value="14929755400">14.929</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.verify_your_answer()</td>
+              <td>1</td>
+              <td class="duration" data-value="66107300">0.066</td>
+              <td class="duration" data-value="66107300">0.066</td>
+              <td class="duration" data-value="66107300">0.066</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatGenieAuto.verify_your_answer_for_without_que_mark()</td>
+              <td>1</td>
+              <td class="duration" data-value="34108700">0.034</td>
+              <td class="duration" data-value="34108700">0.034</td>
+              <td class="duration" data-value="34108700">0.034</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatgenieFileAuto.click_my_task_to_approver_chatgenie_file_upload()</td>
+              <td>1</td>
+              <td class="duration" data-value="10183858600">10.183</td>
+              <td class="duration" data-value="10183858600">10.183</td>
+              <td class="duration" data-value="10183858600">10.183</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatgenieFileAuto.click_on_choose_file_for_chatgenie()</td>
+              <td>1</td>
+              <td class="duration" data-value="10127614000">10.127</td>
+              <td class="duration" data-value="10127614000">10.127</td>
+              <td class="duration" data-value="10127614000">10.127</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatgenieFileAuto.click_on_complete_to_approve_file_upload_task_for_chatgenie()</td>
+              <td>1</td>
+              <td class="duration" data-value="2133033900">2.133</td>
+              <td class="duration" data-value="2133033900">2.133</td>
+              <td class="duration" data-value="2133033900">2.133</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatgenieFileAuto.click_on_dms_button_to_view_pdf_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="4328829200">4.328</td>
+              <td class="duration" data-value="4328829200">4.328</td>
+              <td class="duration" data-value="4328829200">4.328</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatgenieFileAuto.click_on_file_upload_chatgenie()</td>
+              <td>1</td>
+              <td class="duration" data-value="2145622500">2.145</td>
+              <td class="duration" data-value="2145622500">2.145</td>
+              <td class="duration" data-value="2145622500">2.145</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatgenieFileAuto.click_on_upload_button_in_chatgenie()</td>
+              <td>1</td>
+              <td class="duration" data-value="4209531000">4.209</td>
+              <td class="duration" data-value="4209531000">4.209</td>
+              <td class="duration" data-value="4209531000">4.209</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatgenieFileAuto.click_on_view_eys_button_to_view_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="19641426100">19.641</td>
+              <td class="duration" data-value="19641426100">19.641</td>
+              <td class="duration" data-value="19641426100">19.641</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatgenieFileAuto.login_for_chatgenie_file_upload()</td>
+              <td>1</td>
+              <td class="duration" data-value="12067708000">12.067</td>
+              <td class="duration" data-value="12067708000">12.067</td>
+              <td class="duration" data-value="12067708000">12.067</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatgenieFileAuto.login_of_approver_to_approve_file_upload_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="19688046400">19.688</td>
+              <td class="duration" data-value="19688046400">19.688</td>
+              <td class="duration" data-value="19688046400">19.688</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatgenieFileAuto.login_to_view_uploaded_file_present_in_dms()</td>
+              <td>1</td>
+              <td class="duration" data-value="132510471300">2:12.510</td>
+              <td class="duration" data-value="132510471300">2:12.510</td>
+              <td class="duration" data-value="132510471300">2:12.510</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatgenieFileAuto.select_approve_dropdown()</td>
+              <td>1</td>
+              <td class="duration" data-value="8227191000">8.227</td>
+              <td class="duration" data-value="8227191000">8.227</td>
+              <td class="duration" data-value="8227191000">8.227</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatgenieFileAuto.select_cat_and_subcat_for_file_upload_chatgenie()</td>
+              <td>1</td>
+              <td class="duration" data-value="21132761800">21.132</td>
+              <td class="duration" data-value="21132761800">21.132</td>
+              <td class="duration" data-value="21132761800">21.132</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existChatgenieFileAuto.successfully_uploaded_chatgenie_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="60006428100">1:0.006</td>
+              <td class="duration" data-value="60006428100">1:0.006</td>
+              <td class="duration" data-value="60006428100">1:0.006</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existSchedulerreportAuto.click_collabpro_process_to_schedule_its_report()</td>
+              <td>1</td>
+              <td class="duration" data-value="6475509100">6.475</td>
+              <td class="duration" data-value="6475509100">6.475</td>
+              <td class="duration" data-value="6475509100">6.475</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existSchedulerreportAuto.click_collabpro_process_to_schedule_its_weekely_report()</td>
+              <td>1</td>
+              <td class="duration" data-value="6385158200">6.385</td>
+              <td class="duration" data-value="6385158200">6.385</td>
+              <td class="duration" data-value="6385158200">6.385</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existSchedulerreportAuto.click_on_collabpro_schedular_report()</td>
+              <td>1</td>
+              <td class="duration" data-value="2238903500">2.238</td>
+              <td class="duration" data-value="2238903500">2.238</td>
+              <td class="duration" data-value="2238903500">2.238</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existSchedulerreportAuto.click_on_save_button_to_schedule_a_report()</td>
+              <td>1</td>
+              <td class="duration" data-value="2135593100">2.135</td>
+              <td class="duration" data-value="2135593100">2.135</td>
+              <td class="duration" data-value="2135593100">2.135</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existSchedulerreportAuto.click_on_save_to_schedule_a_report()</td>
+              <td>1</td>
+              <td class="duration" data-value="2167025600">2.167</td>
+              <td class="duration" data-value="2167025600">2.167</td>
+              <td class="duration" data-value="2167025600">2.167</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existSchedulerreportAuto.click_on_schedular_report()</td>
+              <td>1</td>
+              <td class="duration" data-value="2305702200">2.305</td>
+              <td class="duration" data-value="2305702200">2.305</td>
+              <td class="duration" data-value="2305702200">2.305</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existSchedulerreportAuto.fill_up_the_schedular_form()</td>
+              <td>1</td>
+              <td class="duration" data-value="63321430400">1:3.321</td>
+              <td class="duration" data-value="63321430400">1:3.321</td>
+              <td class="duration" data-value="63321430400">1:3.321</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existSchedulerreportAuto.fill_up_the_schedular_report_form()</td>
+              <td>1</td>
+              <td class="duration" data-value="66118129900">1:6.118</td>
+              <td class="duration" data-value="66118129900">1:6.118</td>
+              <td class="duration" data-value="66118129900">1:6.118</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existSchedulerreportAuto.login_to_schedule_a_report()</td>
+              <td>1</td>
+              <td class="duration" data-value="16557191800">16.557</td>
+              <td class="duration" data-value="16557191800">16.557</td>
+              <td class="duration" data-value="16557191800">16.557</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existSchedulerreportAuto.login_to_schedule_a_weekely_report()</td>
+              <td>1</td>
+              <td class="duration" data-value="16142559000">16.142</td>
+              <td class="duration" data-value="16142559000">16.142</td>
+              <td class="duration" data-value="16142559000">16.142</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existSchedulerreportAuto.report_sceduled_successfully()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existSchedulerreportAuto.report_sceduled_successfully_message_should_display()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Another_user_click_on_dms_and_view_the_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="12486601100">12.486</td>
+              <td class="duration" data-value="12486601100">12.486</td>
+              <td class="duration" data-value="12486601100">12.486</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Another_user_login_to_check_if_he_got_access()</td>
+              <td>1</td>
+              <td class="duration" data-value="18010611200">18.010</td>
+              <td class="duration" data-value="18010611200">18.010</td>
+              <td class="duration" data-value="18010611200">18.010</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Another_user_successfully_got_the_access()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Click_on_save_access_control()</td>
+              <td>1</td>
+              <td class="duration" data-value="15411916900">15.411</td>
+              <td class="duration" data-value="15411916900">15.411</td>
+              <td class="duration" data-value="15411916900">15.411</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subcriber_has_successfully_uploaded_file_and_gave_access_to_one_user()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subsciber_has_successfully_given_access_to_all_user()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subsciber_has_successfully_given_access_to_another_user_from_DMS()</td>
+              <td>1</td>
+              <td class="duration" data-value="993000">0.000</td>
+              <td class="duration" data-value="993000">0.000</td>
+              <td class="duration" data-value="993000">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subsciber_has_successfully_given_access_to_single_dept()</td>
+              <td>1</td>
+              <td class="duration" data-value="650200">0.000</td>
+              <td class="duration" data-value="650200">0.000</td>
+              <td class="duration" data-value="650200">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subscriber_can_give_by_default_access()</td>
+              <td>1</td>
+              <td class="duration" data-value="655000">0.000</td>
+              <td class="duration" data-value="655000">0.000</td>
+              <td class="duration" data-value="655000">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subscriber_clicked_on_dms_to_give_access_to_another_user()</td>
+              <td>1</td>
+              <td class="duration" data-value="10252496900">10.252</td>
+              <td class="duration" data-value="10252496900">10.252</td>
+              <td class="duration" data-value="10252496900">10.252</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subscriber_clicked_on_ownership_button()</td>
+              <td>1</td>
+              <td class="duration" data-value="2202765500">2.202</td>
+              <td class="duration" data-value="2202765500">2.202</td>
+              <td class="duration" data-value="2202765500">2.202</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subscriber_login_and_upload_handbook_pdf_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="18087113700">18.087</td>
+              <td class="duration" data-value="18087113700">18.087</td>
+              <td class="duration" data-value="18087113700">18.087</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subscriber_login_to_give_access_based_on_single_dept()</td>
+              <td>1</td>
+              <td class="duration" data-value="15800064900">15.800</td>
+              <td class="duration" data-value="15800064900">15.800</td>
+              <td class="duration" data-value="15800064900">15.800</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subscriber_login_to_give_access_to_all_users()</td>
+              <td>1</td>
+              <td class="duration" data-value="16169933400">16.169</td>
+              <td class="duration" data-value="16169933400">16.169</td>
+              <td class="duration" data-value="16169933400">16.169</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subscriber_login_to_give_access_to_another_user_from_dms()</td>
+              <td>1</td>
+              <td class="duration" data-value="13692293800">13.692</td>
+              <td class="duration" data-value="13692293800">13.692</td>
+              <td class="duration" data-value="13692293800">13.692</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subscriber_login_to_give_by_default_access()</td>
+              <td>1</td>
+              <td class="duration" data-value="16003268600">16.003</td>
+              <td class="duration" data-value="16003268600">16.003</td>
+              <td class="duration" data-value="16003268600">16.003</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subscriber_will_give_access_to_another_user()</td>
+              <td>1</td>
+              <td class="duration" data-value="20385401100">20.385</td>
+              <td class="duration" data-value="20385401100">20.385</td>
+              <td class="duration" data-value="20385401100">20.385</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subscriber_will_give_access_to_one_user()</td>
+              <td>1</td>
+              <td class="duration" data-value="19204413600">19.204</td>
+              <td class="duration" data-value="19204413600">19.204</td>
+              <td class="duration" data-value="19204413600">19.204</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subscriber_will_try_to_upload_a_file_and_give_access_based_on_single_dept()</td>
+              <td>1</td>
+              <td class="duration" data-value="26261612700">26.261</td>
+              <td class="duration" data-value="26261612700">26.261</td>
+              <td class="duration" data-value="26261612700">26.261</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.Subscriber_will_try_to_upload_a_file_and_give_access_to_all_users()</td>
+              <td>1</td>
+              <td class="duration" data-value="26350086300">26.350</td>
+              <td class="duration" data-value="26350086300">26.350</td>
+              <td class="duration" data-value="26350086300">26.350</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.click_on_access_controll_icon()</td>
+              <td>1</td>
+              <td class="duration" data-value="2135801700">2.135</td>
+              <td class="duration" data-value="2135801700">2.135</td>
+              <td class="duration" data-value="2135801700">2.135</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.click_on_access_controll_icon_to_give_access_for_single_dept()</td>
+              <td>1</td>
+              <td class="duration" data-value="7126941300">7.126</td>
+              <td class="duration" data-value="7126941300">7.126</td>
+              <td class="duration" data-value="7126941300">7.126</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.click_on_dms_and_view_the_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="22696841400">22.696</td>
+              <td class="duration" data-value="22696841400">22.696</td>
+              <td class="duration" data-value="22696841400">22.696</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.select_all_users()</td>
+              <td>1</td>
+              <td class="duration" data-value="32567919000">32.567</td>
+              <td class="duration" data-value="32567919000">32.567</td>
+              <td class="duration" data-value="32567919000">32.567</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.select_single_dept()</td>
+              <td>1</td>
+              <td class="duration" data-value="30724338600">30.724</td>
+              <td class="duration" data-value="30724338600">30.724</td>
+              <td class="duration" data-value="30724338600">30.724</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.upload_file_for_access_control()</td>
+              <td>1</td>
+              <td class="duration" data-value="25193480700">25.193</td>
+              <td class="duration" data-value="25193480700">25.193</td>
+              <td class="duration" data-value="25193480700">25.193</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.upload_file_to_give_by_default_access()</td>
+              <td>1</td>
+              <td class="duration" data-value="50688089700">50.688</td>
+              <td class="duration" data-value="50688089700">50.688</td>
+              <td class="duration" data-value="50688089700">50.688</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.user_login_and_click_on_dms_to_check_access_got()</td>
+              <td>1</td>
+              <td class="duration" data-value="199197509800">3:19.197</td>
+              <td class="duration" data-value="199197509800">3:19.197</td>
+              <td class="duration" data-value="199197509800">3:19.197</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existUserhandBookAccessControl.user_successfully_got_the_access()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.User_login_and_change_profile_language()</td>
+              <td>1</td>
+              <td class="duration" data-value="11903244300">11.903</td>
+              <td class="duration" data-value="11903244300">11.903</td>
+              <td class="duration" data-value="11903244300">11.903</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.User_verify_the_ans()</td>
+              <td>1</td>
+              <td class="duration" data-value="746451272400">12:26.451</td>
+              <td class="duration" data-value="746451272400">12:26.451</td>
+              <td class="duration" data-value="746451272400">12:26.451</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.click_the_copilot_icon_to_ask_que_in_selected_lang()</td>
+              <td>1</td>
+              <td class="duration" data-value="26512039500">26.512</td>
+              <td class="duration" data-value="26512039500">26.512</td>
+              <td class="duration" data-value="26512039500">26.512</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.clicked_on_disable_mike()</td>
+              <td>1</td>
+              <td class="duration" data-value="2155672000">2.155</td>
+              <td class="duration" data-value="2155672000">2.155</td>
+              <td class="duration" data-value="2155672000">2.155</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.login_and_ask_dress_code_policy_que()</td>
+              <td>1</td>
+              <td class="duration" data-value="14744976400">14.744</td>
+              <td class="duration" data-value="14744976400">14.744</td>
+              <td class="duration" data-value="14744976400">14.744</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.login_and_ask_que_for_pdf_file_and_check_mike_button_if_getting_disabled()</td>
+              <td>1</td>
+              <td class="duration" data-value="15588007200">15.588</td>
+              <td class="duration" data-value="15588007200">15.588</td>
+              <td class="duration" data-value="15588007200">15.588</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.login_and_change_your_lang()</td>
+              <td>1</td>
+              <td class="duration" data-value="14169988800">14.169</td>
+              <td class="duration" data-value="14169988800">14.169</td>
+              <td class="duration" data-value="14169988800">14.169</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.login_to_ask_que_for_pdf_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="13692526400">13.692</td>
+              <td class="duration" data-value="13692526400">13.692</td>
+              <td class="duration" data-value="13692526400">13.692</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.login_to_ask_que_in_choosen_language()</td>
+              <td>1</td>
+              <td class="duration" data-value="13716405800">13.716</td>
+              <td class="duration" data-value="13716405800">13.716</td>
+              <td class="duration" data-value="13716405800">13.716</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.open_copilot_and_ask_handbook_que()</td>
+              <td>1</td>
+              <td class="duration" data-value="26577669500">26.577</td>
+              <td class="duration" data-value="26577669500">26.577</td>
+              <td class="duration" data-value="26577669500">26.577</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.open_copilot_and_ask_handbook_que_for_pdf_file()</td>
+              <td>1</td>
+              <td class="duration" data-value="26657036000">26.657</td>
+              <td class="duration" data-value="26657036000">26.657</td>
+              <td class="duration" data-value="26657036000">26.657</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.open_copilot_and_ask_handbook_que_for_pdf_file_and_click_on_mike_disable()</td>
+              <td>1</td>
+              <td class="duration" data-value="26573819700">26.573</td>
+              <td class="duration" data-value="26573819700">26.573</td>
+              <td class="duration" data-value="26573819700">26.573</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.open_copilot_and_ask_handbook_que_in_choosen_language()</td>
+              <td>1</td>
+              <td class="duration" data-value="26679438600">26.679</td>
+              <td class="duration" data-value="26679438600">26.679</td>
+              <td class="duration" data-value="26679438600">26.679</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.verified_user_ans_in_hindi()</td>
+              <td>1</td>
+              <td class="duration" data-value="992300">0.000</td>
+              <td class="duration" data-value="992300">0.000</td>
+              <td class="duration" data-value="992300">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.verify_ans_got_in_choosen_lang()</td>
+              <td>1</td>
+              <td class="duration" data-value="99422800">0.099</td>
+              <td class="duration" data-value="99422800">0.099</td>
+              <td class="duration" data-value="99422800">0.099</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.verify_ans_got_in_choosen_lang_correctly()</td>
+              <td>1</td>
+              <td class="duration" data-value="105422500">0.105</td>
+              <td class="duration" data-value="105422500">0.105</td>
+              <td class="duration" data-value="105422500">0.105</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.verify_ans_got_properly()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.existuserBhashiniAuto.verify_user_getting_response()</td>
+              <td>1</td>
+              <td class="duration" data-value="26689362700">26.689</td>
+              <td class="duration" data-value="26689362700">26.689</td>
+              <td class="duration" data-value="26689362700">26.689</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookFaqflow.level_one_user_click_on_my_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="10200006700">10.200</td>
+              <td class="duration" data-value="10200006700">10.200</td>
+              <td class="duration" data-value="10200006700">10.200</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookFaqflow.level_one_user_will_approve_the_faq_by_level_two_user()</td>
+              <td>1</td>
+              <td class="duration" data-value="13974869000">13.974</td>
+              <td class="duration" data-value="13974869000">13.974</td>
+              <td class="duration" data-value="13974869000">13.974</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookFaqflow.level_one_user_will_login()</td>
+              <td>1</td>
+              <td class="duration" data-value="19929447200">19.929</td>
+              <td class="duration" data-value="19929447200">19.929</td>
+              <td class="duration" data-value="19929447200">19.929</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookFaqflow.level_two_has_created_handbook_faq_successfuly()</td>
+              <td>1</td>
+              <td class="duration" data-value="998300">0.000</td>
+              <td class="duration" data-value="998300">0.000</td>
+              <td class="duration" data-value="998300">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookFaqflow.level_two_user_click_on_handbook()</td>
+              <td>1</td>
+              <td class="duration" data-value="6562587700">6.562</td>
+              <td class="duration" data-value="6562587700">6.562</td>
+              <td class="duration" data-value="6562587700">6.562</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookFaqflow.level_two_user_has_successfully_created_handbook_faq()</td>
+              <td>1</td>
+              <td class="duration" data-value="1019400">0.001</td>
+              <td class="duration" data-value="1019400">0.001</td>
+              <td class="duration" data-value="1019400">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookFaqflow.level_two_user_will_create_handbook_faq()</td>
+              <td>1</td>
+              <td class="duration" data-value="22204467100">22.204</td>
+              <td class="duration" data-value="22204467100">22.204</td>
+              <td class="duration" data-value="22204467100">22.204</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookFaqflow.level_two_user_will_sign_in()</td>
+              <td>1</td>
+              <td class="duration" data-value="22632557900">22.632</td>
+              <td class="duration" data-value="22632557900">22.632</td>
+              <td class="duration" data-value="22632557900">22.632</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookFaqflow.level_two_will_login_to_check_handbook_faq()</td>
+              <td>1</td>
+              <td class="duration" data-value="20122617300">20.122</td>
+              <td class="duration" data-value="20122617300">20.122</td>
+              <td class="duration" data-value="20122617300">20.122</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookUploadAutoexistUser.level_one_user_click_on_my_task_for_uploadflow()</td>
+              <td>1</td>
+              <td class="duration" data-value="8220825500">8.220</td>
+              <td class="duration" data-value="8220825500">8.220</td>
+              <td class="duration" data-value="8220825500">8.220</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookUploadAutoexistUser.level_one_user_will_approve_the_uploadfile_by_level_two_user()</td>
+              <td>1</td>
+              <td class="duration" data-value="68541265500">1:8.541</td>
+              <td class="duration" data-value="68541265500">1:8.541</td>
+              <td class="duration" data-value="68541265500">1:8.541</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookUploadAutoexistUser.level_one_user_will_login_for_uploadflow()</td>
+              <td>1</td>
+              <td class="duration" data-value="19969348900">19.969</td>
+              <td class="duration" data-value="19969348900">19.969</td>
+              <td class="duration" data-value="19969348900">19.969</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookUploadAutoexistUser.level_two_has_created_handbook_uploadfile_successfuly()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookUploadAutoexistUser.level_two_user_click_on_handbook_for_uploadfile()</td>
+              <td>1</td>
+              <td class="duration" data-value="5593036800">5.593</td>
+              <td class="duration" data-value="5593036800">5.593</td>
+              <td class="duration" data-value="5593036800">5.593</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookUploadAutoexistUser.level_two_user_has_successfully_created_handbook_upload()</td>
+              <td>1</td>
+              <td class="duration" data-value="60003192900">1:0.003</td>
+              <td class="duration" data-value="60003192900">1:0.003</td>
+              <td class="duration" data-value="60003192900">1:0.003</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookUploadAutoexistUser.level_two_user_will_create_handbook_upload()</td>
+              <td>1</td>
+              <td class="duration" data-value="42526272300">42.526</td>
+              <td class="duration" data-value="42526272300">42.526</td>
+              <td class="duration" data-value="42526272300">42.526</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookUploadAutoexistUser.level_two_user_will_sign_in_for_uploadflow()</td>
+              <td>1</td>
+              <td class="duration" data-value="19830746200">19.830</td>
+              <td class="duration" data-value="19830746200">19.830</td>
+              <td class="duration" data-value="19830746200">19.830</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.handbookUploadAutoexistUser.level_two_will_login_to_check_handbook_uploadfile()</td>
+              <td>1</td>
+              <td class="duration" data-value="20453885200">20.453</td>
+              <td class="duration" data-value="20453885200">20.453</td>
+              <td class="duration" data-value="20453885200">20.453</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.managmentReport.download_the_report()</td>
+              <td>1</td>
+              <td class="duration" data-value="12618333100">12.618</td>
+              <td class="duration" data-value="12618333100">12.618</td>
+              <td class="duration" data-value="12618333100">12.618</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.managmentReport.login_and_check_Pending_Tasks_Report_DetailsMyTeam_data_details()</td>
+              <td>1</td>
+              <td class="duration" data-value="13810686200">13.810</td>
+              <td class="duration" data-value="13810686200">13.810</td>
+              <td class="duration" data-value="13810686200">13.810</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.managmentReport.login_and_download_report()</td>
+              <td>1</td>
+              <td class="duration" data-value="14567233400">14.567</td>
+              <td class="duration" data-value="14567233400">14.567</td>
+              <td class="duration" data-value="14567233400">14.567</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.managmentReport.verify_the_data_details()</td>
+              <td>1</td>
+              <td class="duration" data-value="17883783200">17.883</td>
+              <td class="duration" data-value="17883783200">17.883</td>
+              <td class="duration" data-value="17883783200">17.883</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.Reviewer_level_has_successfully_completed_a_project_managment_task_received_for_review()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.click_on_canban_board()</td>
+              <td>1</td>
+              <td class="duration" data-value="6263013400">6.263</td>
+              <td class="duration" data-value="6263013400">6.263</td>
+              <td class="duration" data-value="6263013400">6.263</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.click_on_complete_button_for_ivoice_creation()</td>
+              <td>1</td>
+              <td class="duration" data-value="27715725500">27.715</td>
+              <td class="duration" data-value="27715725500">27.715</td>
+              <td class="duration" data-value="27715725500">27.715</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.click_on_invoice_creation_for_project_managment()</td>
+              <td>1</td>
+              <td class="duration" data-value="2208268400">2.208</td>
+              <td class="duration" data-value="2208268400">2.208</td>
+              <td class="duration" data-value="2208268400">2.208</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.click_on_my_task_for_project_managment()</td>
+              <td>1</td>
+              <td class="duration" data-value="29220175900">29.220</td>
+              <td class="duration" data-value="29220175900">29.220</td>
+              <td class="duration" data-value="29220175900">29.220</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.click_on_my_task_to_complete_project_managment_self_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="10167147200">10.167</td>
+              <td class="duration" data-value="10167147200">10.167</td>
+              <td class="duration" data-value="10167147200">10.167</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.click_on_my_task_to_review_project_managment_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="10113227300">10.113</td>
+              <td class="duration" data-value="10113227300">10.113</td>
+              <td class="duration" data-value="10113227300">10.113</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.click_on_proceed_after_filling_task_form()</td>
+              <td>1</td>
+              <td class="duration" data-value="10177065900">10.177</td>
+              <td class="duration" data-value="10177065900">10.177</td>
+              <td class="duration" data-value="10177065900">10.177</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.click_on_proceed_after_filling_task_form_for_self_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="12173686500">12.173</td>
+              <td class="duration" data-value="12173686500">12.173</td>
+              <td class="duration" data-value="12173686500">12.173</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.click_on_project_managment_button()</td>
+              <td>1</td>
+              <td class="duration" data-value="2165489400">2.165</td>
+              <td class="duration" data-value="2165489400">2.165</td>
+              <td class="duration" data-value="2165489400">2.165</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.click_on_project_managment_button_for_self_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="2159961000">2.159</td>
+              <td class="duration" data-value="2159961000">2.159</td>
+              <td class="duration" data-value="2159961000">2.159</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.complete_the_project_managment_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="10188021100">10.188</td>
+              <td class="duration" data-value="10188021100">10.188</td>
+              <td class="duration" data-value="10188021100">10.188</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.complete_the_project_managmnet_self_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="27001603700">27.001</td>
+              <td class="duration" data-value="27001603700">27.001</td>
+              <td class="duration" data-value="27001603700">27.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.fill_task_from()</td>
+              <td>1</td>
+              <td class="duration" data-value="20638722400">20.638</td>
+              <td class="duration" data-value="20638722400">20.638</td>
+              <td class="duration" data-value="20638722400">20.638</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.fill_task_from_for_self_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="13356164900">13.356</td>
+              <td class="duration" data-value="13356164900">13.356</td>
+              <td class="duration" data-value="13356164900">13.356</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.fill_the_invoice_creation_form()</td>
+              <td>1</td>
+              <td class="duration" data-value="11111180000">11.111</td>
+              <td class="duration" data-value="11111180000">11.111</td>
+              <td class="duration" data-value="11111180000">11.111</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.level_one_has_successfully_assigned_a_task_to_level_two_user_for_project_managment()</td>
+              <td>1</td>
+              <td class="duration" data-value="998400">0.000</td>
+              <td class="duration" data-value="998400">0.000</td>
+              <td class="duration" data-value="998400">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.level_two_has_successfully_completed_a_task_for_project_managment()</td>
+              <td>1</td>
+              <td class="duration" data-value="1164200">0.001</td>
+              <td class="duration" data-value="1164200">0.001</td>
+              <td class="duration" data-value="1164200">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_and_check_my_task_task_created_by_me_options_are_displayed()</td>
+              <td>1</td>
+              <td class="duration" data-value="25359480200">25.359</td>
+              <td class="duration" data-value="25359480200">25.359</td>
+              <td class="duration" data-value="25359480200">25.359</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_and_check_search_functionslity_in_kanban_board()</td>
+              <td>1</td>
+              <td class="duration" data-value="22798411000">22.798</td>
+              <td class="duration" data-value="22798411000">22.798</td>
+              <td class="duration" data-value="22798411000">22.798</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_and_select_my_team_option()</td>
+              <td>1</td>
+              <td class="duration" data-value="16048979100">16.048</td>
+              <td class="duration" data-value="16048979100">16.048</td>
+              <td class="duration" data-value="16048979100">16.048</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_for_invoice_creation()</td>
+              <td>1</td>
+              <td class="duration" data-value="16079240600">16.079</td>
+              <td class="duration" data-value="16079240600">16.079</td>
+              <td class="duration" data-value="16079240600">16.079</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_for_level_Reviewer_user_for_project_managment_task_review()</td>
+              <td>1</td>
+              <td class="duration" data-value="14446118900">14.446</td>
+              <td class="duration" data-value="14446118900">14.446</td>
+              <td class="duration" data-value="14446118900">14.446</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_for_level_one_user_for_project_managment()</td>
+              <td>1</td>
+              <td class="duration" data-value="12216697000">12.216</td>
+              <td class="duration" data-value="12216697000">12.216</td>
+              <td class="duration" data-value="12216697000">12.216</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_for_level_two_user_for_project_managment()</td>
+              <td>1</td>
+              <td class="duration" data-value="15469918600">15.469</td>
+              <td class="duration" data-value="15469918600">15.469</td>
+              <td class="duration" data-value="15469918600">15.469</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_for_self_task_project_managment()</td>
+              <td>1</td>
+              <td class="duration" data-value="15607312500">15.607</td>
+              <td class="duration" data-value="15607312500">15.607</td>
+              <td class="duration" data-value="15607312500">15.607</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_to_check_all_dropdown_fields_are_listed()</td>
+              <td>1</td>
+              <td class="duration" data-value="24298758000">24.298</td>
+              <td class="duration" data-value="24298758000">24.298</td>
+              <td class="duration" data-value="24298758000">24.298</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_to_check_drag_and_drop_task_in_kanban_board()</td>
+              <td>1</td>
+              <td class="duration" data-value="15829882800">15.829</td>
+              <td class="duration" data-value="15829882800">15.829</td>
+              <td class="duration" data-value="15829882800">15.829</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_to_check_if_priority_option_can_be_selected()</td>
+              <td>1</td>
+              <td class="duration" data-value="16112892000">16.112</td>
+              <td class="duration" data-value="16112892000">16.112</td>
+              <td class="duration" data-value="16112892000">16.112</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_to_check_project_managment_kanban_board_process()</td>
+              <td>1</td>
+              <td class="duration" data-value="18296774600">18.296</td>
+              <td class="duration" data-value="18296774600">18.296</td>
+              <td class="duration" data-value="18296774600">18.296</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_to_check_project_managment_related_process_is_displyed()</td>
+              <td>1</td>
+              <td class="duration" data-value="15970962200">15.970</td>
+              <td class="duration" data-value="15970962200">15.970</td>
+              <td class="duration" data-value="15970962200">15.970</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_to_edit_task_card_from_kanban_board()</td>
+              <td>1</td>
+              <td class="duration" data-value="21899140800">21.899</td>
+              <td class="duration" data-value="21899140800">21.899</td>
+              <td class="duration" data-value="21899140800">21.899</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_to_select_dropdown_n_all_columns_are_selected()</td>
+              <td>1</td>
+              <td class="duration" data-value="16300497900">16.300</td>
+              <td class="duration" data-value="16300497900">16.300</td>
+              <td class="duration" data-value="16300497900">16.300</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.login_user_for_project_managment_self_task_completion()</td>
+              <td>1</td>
+              <td class="duration" data-value="15832696000">15.832</td>
+              <td class="duration" data-value="15832696000">15.832</td>
+              <td class="duration" data-value="15832696000">15.832</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.main_complete_the_project_managmnet_task()</td>
+              <td>1</td>
+              <td class="duration" data-value="25188224500">25.188</td>
+              <td class="duration" data-value="25188224500">25.188</td>
+              <td class="duration" data-value="25188224500">25.188</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.successfully_assigned_a_task_to_yourself_for_project_managment()</td>
+              <td>1</td>
+              <td class="duration" data-value="1040900">0.001</td>
+              <td class="duration" data-value="1040900">0.001</td>
+              <td class="duration" data-value="1040900">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.successfully_completed_a_project_managment_self_task_received()</td>
+              <td>1</td>
+              <td class="duration" data-value="1019900">0.001</td>
+              <td class="duration" data-value="1019900">0.001</td>
+              <td class="duration" data-value="1019900">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.successfully_filled_invoice_creation_form_for_project_managment()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.verify_after_selecting_My_Team_its_related_columns_are_displayed()</td>
+              <td>1</td>
+              <td class="duration" data-value="11767610200">11.767</td>
+              <td class="duration" data-value="11767610200">11.767</td>
+              <td class="duration" data-value="11767610200">11.767</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.verify_all_dropdown_fields_are_listed()</td>
+              <td>1</td>
+              <td class="duration" data-value="397629200">0.397</td>
+              <td class="duration" data-value="397629200">0.397</td>
+              <td class="duration" data-value="397629200">0.397</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.verify_all_these_options_are_displayed()</td>
+              <td>1</td>
+              <td class="duration" data-value="5508793900">5.508</td>
+              <td class="duration" data-value="5508793900">5.508</td>
+              <td class="duration" data-value="5508793900">5.508</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.verify_search_functionality_in_kanban_is_working()</td>
+              <td>1</td>
+              <td class="duration" data-value="5652755800">5.652</td>
+              <td class="duration" data-value="5652755800">5.652</td>
+              <td class="duration" data-value="5652755800">5.652</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.verify_select_drowpdown_n_all_columns_are_selected()</td>
+              <td>1</td>
+              <td class="duration" data-value="10529618200">10.529</td>
+              <td class="duration" data-value="10529618200">10.529</td>
+              <td class="duration" data-value="10529618200">10.529</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.verify_task_is_edited_from_kanban()</td>
+              <td>1</td>
+              <td class="duration" data-value="26304649200">26.304</td>
+              <td class="duration" data-value="26304649200">26.304</td>
+              <td class="duration" data-value="26304649200">26.304</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.verify_that_related_process_is_displayed()</td>
+              <td>1</td>
+              <td class="duration" data-value="6271793300">6.271</td>
+              <td class="duration" data-value="6271793300">6.271</td>
+              <td class="duration" data-value="6271793300">6.271</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.verify_user_able_to_drag_and_drop_selected_task_in_kanban_board()</td>
+              <td>1</td>
+              <td class="duration" data-value="22720519300">22.720</td>
+              <td class="duration" data-value="22720519300">22.720</td>
+              <td class="duration" data-value="22720519300">22.720</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.projectManagment.verify_user_able_to_select_priority_option_from_task_dropdown()</td>
+              <td>1</td>
+              <td class="duration" data-value="8480898800">8.480</td>
+              <td class="duration" data-value="8480898800">8.480</td>
+              <td class="duration" data-value="8480898800">8.480</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartAp.Subscriber_login_for_Idp_invoice_loading()</td>
+              <td>1</td>
+              <td class="duration" data-value="8001218000">8.001</td>
+              <td class="duration" data-value="8001218000">8.001</td>
+              <td class="duration" data-value="8001218000">8.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartAp.check_uploaded_invoice_details()</td>
+              <td>1</td>
+              <td class="duration" data-value="16649655300">16.649</td>
+              <td class="duration" data-value="16649655300">16.649</td>
+              <td class="duration" data-value="16649655300">16.649</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartAp.click_on_choose_file_button_for_idpprocess()</td>
+              <td>1</td>
+              <td class="duration" data-value="11112608900">11.112</td>
+              <td class="duration" data-value="11112608900">11.112</td>
+              <td class="duration" data-value="11112608900">11.112</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartAp.click_on_multiupload_gen_ai()</td>
+              <td>1</td>
+              <td class="duration" data-value="3112725300">3.112</td>
+              <td class="duration" data-value="3112725300">3.112</td>
+              <td class="duration" data-value="3112725300">3.112</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartAp.click_on_mytask_for_idpprocess()</td>
+              <td>1</td>
+              <td class="duration" data-value="12309637100">12.309</td>
+              <td class="duration" data-value="12309637100">12.309</td>
+              <td class="duration" data-value="12309637100">12.309</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartAp.click_on_save_and_continue_idp_invoice()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartAp.click_on_upload_file_button_for_idpprocess()</td>
+              <td>1</td>
+              <td class="duration" data-value="20063786100">20.063</td>
+              <td class="duration" data-value="20063786100">20.063</td>
+              <td class="duration" data-value="20063786100">20.063</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartAp.click_on_view_icon_for_invoice_task_check()</td>
+              <td>1</td>
+              <td class="duration" data-value="8401753100">8.401</td>
+              <td class="duration" data-value="8401753100">8.401</td>
+              <td class="duration" data-value="8401753100">8.401</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartAp.done_with_upload_file_for_idpprocess()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartAp.invoice_uploaded_successfully()</td>
+              <td>1</td>
+              <td class="duration" data-value="997800">0.000</td>
+              <td class="duration" data-value="997800">0.000</td>
+              <td class="duration" data-value="997800">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartAp.subscriber_login_for_idp()</td>
+              <td>1</td>
+              <td class="duration" data-value="15613963300">15.613</td>
+              <td class="duration" data-value="15613963300">15.613</td>
+              <td class="duration" data-value="15613963300">15.613</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.click_on_smart_salescanban_board()</td>
+              <td>1</td>
+              <td class="duration" data-value="4210211400">4.210</td>
+              <td class="duration" data-value="4210211400">4.210</td>
+              <td class="duration" data-value="4210211400">4.210</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.login_and_check_my_task_task_created_by_me_options_are_displayed_for_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="25454766400">25.454</td>
+              <td class="duration" data-value="25454766400">25.454</td>
+              <td class="duration" data-value="25454766400">25.454</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.login_and_check_search_functionslity_in_smart_sales_kanban_board()</td>
+              <td>1</td>
+              <td class="duration" data-value="48877858500">48.877</td>
+              <td class="duration" data-value="48877858500">48.877</td>
+              <td class="duration" data-value="48877858500">48.877</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.login_and_select_my_team_option_for_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="26361513000">26.361</td>
+              <td class="duration" data-value="26361513000">26.361</td>
+              <td class="duration" data-value="26361513000">26.361</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.login_to_check_all_dropdown_fields_are_listed_for_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="40043049200">40.043</td>
+              <td class="duration" data-value="40043049200">40.043</td>
+              <td class="duration" data-value="40043049200">40.043</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.login_to_check_drag_and_drop_task_in_smart_sales_kanban_board()</td>
+              <td>1</td>
+              <td class="duration" data-value="16760429200">16.760</td>
+              <td class="duration" data-value="16760429200">16.760</td>
+              <td class="duration" data-value="16760429200">16.760</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.login_to_check_if_BDR_option_can_be_selected_for_samrt_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="15859893800">15.859</td>
+              <td class="duration" data-value="15859893800">15.859</td>
+              <td class="duration" data-value="15859893800">15.859</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.login_to_check_smart_sales_kanban_board_process()</td>
+              <td>1</td>
+              <td class="duration" data-value="15605366700">15.605</td>
+              <td class="duration" data-value="15605366700">15.605</td>
+              <td class="duration" data-value="15605366700">15.605</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.login_to_check_smart_sales_related_process_is_displyed()</td>
+              <td>1</td>
+              <td class="duration" data-value="16421103500">16.421</td>
+              <td class="duration" data-value="16421103500">16.421</td>
+              <td class="duration" data-value="16421103500">16.421</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.login_to_edit_task_card_from_smart_sales_kanban_board()</td>
+              <td>1</td>
+              <td class="duration" data-value="40901790100">40.901</td>
+              <td class="duration" data-value="40901790100">40.901</td>
+              <td class="duration" data-value="40901790100">40.901</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.login_to_select_dropdown_n_all_columns_are_selected_for_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="15904596700">15.904</td>
+              <td class="duration" data-value="15904596700">15.904</td>
+              <td class="duration" data-value="15904596700">15.904</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.verify_after_selecting_My_Team_its_related_columns_are_displayed_for_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="24367984500">24.367</td>
+              <td class="duration" data-value="24367984500">24.367</td>
+              <td class="duration" data-value="24367984500">24.367</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.verify_all_dropdown_fields_are_listed_for_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="329114900">0.329</td>
+              <td class="duration" data-value="329114900">0.329</td>
+              <td class="duration" data-value="329114900">0.329</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.verify_all_these_options_are_displayed_for_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="7211186600">7.211</td>
+              <td class="duration" data-value="7211186600">7.211</td>
+              <td class="duration" data-value="7211186600">7.211</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.verify_search_functionality_in_smart_sales_kanban_is_working()</td>
+              <td>1</td>
+              <td class="duration" data-value="5722603100">5.722</td>
+              <td class="duration" data-value="5722603100">5.722</td>
+              <td class="duration" data-value="5722603100">5.722</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.verify_select_drowpdown_n_all_columns_are_selected_for_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="28563232500">28.563</td>
+              <td class="duration" data-value="28563232500">28.563</td>
+              <td class="duration" data-value="28563232500">28.563</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.verify_task_is_edited_from_smart_sales_kanban()</td>
+              <td>1</td>
+              <td class="duration" data-value="20480579900">20.480</td>
+              <td class="duration" data-value="20480579900">20.480</td>
+              <td class="duration" data-value="20480579900">20.480</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.verify_that_smart_sales_related_process_is_displayed()</td>
+              <td>1</td>
+              <td class="duration" data-value="15500184800">15.500</td>
+              <td class="duration" data-value="15500184800">15.500</td>
+              <td class="duration" data-value="15500184800">15.500</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.verify_user_able_to_drag_and_drop_selected_task_in_smart_sales_kanban_board()</td>
+              <td>1</td>
+              <td class="duration" data-value="40077424300">40.077</td>
+              <td class="duration" data-value="40077424300">40.077</td>
+              <td class="duration" data-value="40077424300">40.077</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">StepDefinition.smartSaleskanban.verify_user_able_to_select_BDR_option_from_dropdown_for_smart_sales()</td>
+              <td>1</td>
+              <td class="duration" data-value="26447083600">26.447</td>
+              <td class="duration" data-value="26447083600">26.447</td>
+              <td class="duration" data-value="26447083600">26.447</td>
+              <td class="passed">100.00%</td>
+            </tr>
+        </tbody>
+
+        <tfoot class="total">
+          <tr>
+            <td>378</td>
+            <td>596</td>
+            <td class="duration">11.794</td>
+            <td class="duration">12:26.451</td>
+            <td class="duration">1:57:9.406</td>
+            <td>Totals</td>
+          </tr>
+        </tfoot>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>

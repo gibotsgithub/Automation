@@ -1,0 +1,1248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="7,031.58" tests="110" skipped="0" failures="11" errors="0">
+<testcase classname="Collabpro process and invoice creation" name="Verify user able to assign task successufully" time="49.38">
+<system-out><![CDATA[
+Given login for level one user for project managment........................passed
+When click on project managment button......................................passed
+And fill task from..........................................................passed
+And click on proceed after filling task form................................passed
+Then level one has successfully assigned a task to level two user for project managment.passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Verify user able to complete the task and send forward to reviewer successfully" time="57.106">
+<system-out><![CDATA[
+Given login for level two user for project managment........................passed
+When click on my task for project managment.................................passed
+And complete the project managment task.....................................passed
+Then level two has successfully completed a task for project managment......passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Successful login with valid credentials for Reviewer level to review the project managmnet task" time="51.864">
+<system-out><![CDATA[
+Given login for level Reviewer user for project managment task review.......passed
+When click on my task to review project managment task......................passed
+And complete the project managmnet task.....................................passed
+Then Reviewer level has successfully completed a project managment task received for review.passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Verify user able to assign task yourself" time="45.364">
+<system-out><![CDATA[
+Given login for self task project managment.................................passed
+When click on project managment button for self task........................passed
+And fill task from for self task............................................passed
+And click on proceed after filling task form for self task..................passed
+Then successfully assigned a task to yourself for project managment.........passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="User will complete the self assigned project managmnet task" time="55.158">
+<system-out><![CDATA[
+Given login user for project managment self task completion.................passed
+When click on my task to complete project managment self task...............passed
+And complete the project managmnet self task................................passed
+Then successfully completed a project managment self task received..........passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Successful login with valid credentials for invoice creation" time="59.081">
+<failure type="org.openqa.selenium.NoSuchElementException" message="no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[normalize-space()='Accept']&quot;}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ad08eed9aabff3a882ef7f21eb4199c5, findElement {using=xpath, value=//button[normalize-space()='Accept']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52629}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52629/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ad08eed9aabff3a882ef7f21eb4199c5">
+<![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//button[normalize-space()='Accept']"}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ad08eed9aabff3a882ef7f21eb4199c5, findElement {using=xpath, value=//button[normalize-space()='Accept']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52629}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52629/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ad08eed9aabff3a882ef7f21eb4199c5
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at StepDefinition.projectManagment.click_on_complete_button_for_ivoice_creation(projectManagment.java:748)
+	at ✽.click on complete button for ivoice creation(file:///C:/Users/User/eclipse-workspace/existingUser/src/test/resources/Features/aproductionSanityprojectmanagment.feature:45)
+]]>
+</failure>
+<system-out><![CDATA[
+Given login for invoice creation............................................passed
+When click on invoice creation for project managment........................passed
+And fill the invoice creation form..........................................passed
+And click on complete button for ivoice creation............................failed
+Then successfully filled invoice creation form for project managment........skipped
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Verify kanban board to be displayed as microprocess" time="26.622">
+<system-out><![CDATA[
+Given login to check project managment kanban board process.................passed
+When click on canban board..................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Verify when kanban is opened, dropdown options of that related process is displayed" time="24.597">
+<system-out><![CDATA[
+Given login to check project managment related process is displyed..........passed
+When verify that related process is displayed...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Verify when dropdown options are clicked all columns are related to the option selected" time="29.106">
+<system-out><![CDATA[
+Given login to select dropdown n all columns are selected...................passed
+When verify select drowpdown n all columns are selected.....................passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Verify user is able to select priority option from drowpdown" time="27.035">
+<system-out><![CDATA[
+Given login to check if priority option can be selected.....................passed
+When verify user able to select priority option from dropdown...............passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Verify user is able to drag and drop task from one column to another" time="40.886">
+<system-out><![CDATA[
+Given login to check drag and drop task in kanban board.....................passed
+When verify user able to drag and drop selected task in kanban board........passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Verify all dropdown fields are listed as options" time="26.92">
+<system-out><![CDATA[
+Given login to check all dropdown fields are listed.........................passed
+When verify all dropdown fields are listed..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Verify user is able to edit task card" time="50.504">
+<system-out><![CDATA[
+Given login to edit task card from kanban board.............................passed
+When verify task is edited from kanban......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Verify dropdown search functionality filters fields correctly" time="30.743">
+<system-out><![CDATA[
+Given login and check search functionslity in kanban board..................passed
+When verify search functionality in kanban is working.......................passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Verify My task, task created by me, My team and My department options are displayed" time="33.074">
+<system-out><![CDATA[
+Given login and check my task task created by me options are displayed......passed
+When verify all these options are displayed.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Collabpro process and invoice creation" name="Verify My task, task created by me, My team and My department options when selected columns are displayed for selected options" time="30.077">
+<system-out><![CDATA[
+Given login and select my team option.......................................passed
+When verify after selecting My Team its related columns are displayed.......passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Faq and File Upload" name="Verify that when user opens handbook Co-pilot a welcome message should be displayed" time="23.315">
+<system-out><![CDATA[
+Given home page.............................................................passed
+And click the copilot icon..................................................passed
+Then welcom message is displayed............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Faq and File Upload" name="handbook(FAQ)" time="42.579">
+<system-out><![CDATA[
+Given Click on Handbook FAQ.................................................passed
+When Create que and Ans and proceed.........................................passed
+Then Created que and Ans successfully.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Faq and File Upload" name="will check for correct ans for created que" time="26.308">
+<system-out><![CDATA[
+Given click on handbook copiolot............................................passed
+Then user is able to access handbook easilyvthrough Co-pilot................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Faq and File Upload" name="Verify that user is able enter a question in text field of Co-pilot" time="29.966">
+<system-out><![CDATA[
+Given Ask your que..........................................................passed
+Then user entered question successfully.....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Faq and File Upload" name="verify that send button is working in copiolot" time="32.041">
+<system-out><![CDATA[
+Given verify that send button is working in copiolot........................passed
+And click on submit button..................................................passed
+Then submit button clicked successfully.....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Faq and File Upload" name="Verify the answer to user is in simple form and understandable" time="54.721">
+<system-out><![CDATA[
+Given login to get answer...................................................passed
+And scroll copilot..........................................................passed
+And get the ans string......................................................passed
+Then got correct ans........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Faq and File Upload" name="Verify that user is able to clear the question typed" time="32.946">
+<system-out><![CDATA[
+Given login to type a question..............................................passed
+And type a question.........................................................passed
+And clear a question........................................................passed
+Then typed question cleared successfully....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Faq and File Upload" name="Handbook upload file process" time="54.737">
+<system-out><![CDATA[
+Given click on home.........................................................passed
+When click on Hnabook upload button.........................................passed
+And fill catagory and subcatagory...........................................passed
+And click on choose file button.............................................passed
+And click on upload button..................................................passed
+And click on yes button.....................................................passed
+Then File uploaded successfully.............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Faq and File Upload" name="check dms for updated file version" time="22.291">
+<system-out><![CDATA[
+Given click on home for version controll....................................passed
+When click on dms for version check.........................................passed
+And click on handbook for version check.....................................passed
+And click on version button and check updated version.......................passed
+Then successfully checked version...........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Faq and File Upload" name="check file edit in version controll" time="58.892">
+<system-out><![CDATA[
+Given click on home for version controll file edit..........................passed
+When click on handbook upload file for edit file............................passed
+And click on choose file button to edit file................................passed
+And click on click on eys button to edit file...............................passed
+And select version..........................................................passed
+And click on save changes...................................................passed
+And click on upload button to proceed.......................................passed
+Then successfully done this step............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Faq and File Upload" name="In Documents, should be able to view it by opening the file" time="33.044">
+<system-out><![CDATA[
+Given click on doc..........................................................passed
+When click on handbk drpdwn.................................................passed
+And click on view button....................................................passed
+Then file viwed successfully................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Faq and File Upload" name="Ask query--What are the elements of Dress code policy" time="30.721">
+<system-out><![CDATA[
+Given login to ask a dress code que.........................................passed
+When type a que.............................................................passed
+And submit a que............................................................passed
+Then got the ans related to dress code policy...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Faq and File Upload" name="download the uploaded file" time="24.635">
+<system-out><![CDATA[
+Given login to download file................................................passed
+Then file downloaded successfully...........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook faq flow" name="Successful login for level two" time="47.214">
+<system-out><![CDATA[
+Given level two user will sign in...........................................passed
+When level two user will create handbook faq................................passed
+Then level two user has successfully created handbook faq...................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook faq flow" name="Successful login for level one" time="46.315">
+<system-out><![CDATA[
+Given level one user will login.............................................passed
+When level one user click on my task........................................passed
+And level one user will approve the faq by level two user...................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook faq flow" name="Successful login for level two to check their created handbook faq" time="28.913">
+<system-out><![CDATA[
+Given level two will login to check handbook faq............................passed
+When level two user click on handbook.......................................passed
+Then level two has created handbook faq successfuly.........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook upload file flow" name="Successful login for level two to upload a file" time="124.303">
+<system-out><![CDATA[
+Given level two user will sign in for uploadflow............................passed
+When level two user will create handbook upload.............................passed
+Then level two user has successfully created handbook upload................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook upload file flow" name="Successful login for level one for uploadflow" time="98.71">
+<system-out><![CDATA[
+Given level one user will login for uploadflow..............................passed
+When level one user click on my task for uploadflow.........................passed
+And level one user will approve the uploadfile by level two user............passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook upload file flow" name="Successful login for level two to check their created handbook uploadfile" time="27.916">
+<failure type="org.openqa.selenium.StaleElementReferenceException" message="stale element reference: stale element not found in the current frame
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9ef5cb284576547036b17acfa962ee3b, clickElement {id=f.D1FABD0F2059762E11BEFF1571D7C717.d.D1BAD359DBD2433E35C1CB6362B88B80.e.173}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53140}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53140/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (9ef5cb284576547036b17acfa962ee3b)] -&gt; id: view0]
+Session ID: 9ef5cb284576547036b17acfa962ee3b">
+<![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9ef5cb284576547036b17acfa962ee3b, clickElement {id=f.D1FABD0F2059762E11BEFF1571D7C717.d.D1BAD359DBD2433E35C1CB6362B88B80.e.173}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53140}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53140/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (9ef5cb284576547036b17acfa962ee3b)] -> id: view0]
+Session ID: 9ef5cb284576547036b17acfa962ee3b
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at StepDefinition.handbookUploadAutoexistUser.level_two_user_click_on_handbook_for_uploadfile(handbookUploadAutoexistUser.java:316)
+	at ✽.level two user click on handbook for uploadfile(file:///C:/Users/User/eclipse-workspace/existingUser/src/test/resources/Features/dhandbookUploadflow.feature:18)
+]]>
+</failure>
+<system-out><![CDATA[
+Given level two will login to check handbook uploadfile.....................passed
+When level two user click on handbook for uploadfile........................failed
+Then level two has created handbook uploadfile successfuly..................skipped
+]]></system-out>
+</testcase>
+<testcase classname="HelpTour" name="Successful login for Subscriber for helptour production" time="78.72">
+<system-out><![CDATA[
+Given Subscriber login for help tour production.............................passed
+And click on managment production...........................................passed
+And check all flow on managment production..................................passed
+And click on collapro to check helptour production..........................passed
+And check all flow on collabpro production..................................passed
+And click on setupwizard to check helptour production.......................passed
+And check all flow on setupwizzard production...............................passed
+Then help tour working in production........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="Successful login with valid credentials for chatgenie code copy" time="20.245">
+<system-out><![CDATA[
+Given login for chatgenie...................................................passed
+When click on setup wizard for chatgenie....................................passed
+And click on chatlogin to copy code.........................................passed
+And click on copy code......................................................passed
+Then successfully copied chatgenie code.....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="login for creating queAns for chatgenie" time="29.696">
+<system-out><![CDATA[
+Given login for creating queAns chatgenie...................................passed
+When click on chatGenie button..............................................passed
+And create QueAns for chatGenie.............................................passed
+And click on proceed button in chat genie form..............................passed
+Then successfully created chatgenie QueAns..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="login for approving queAns for chatgenie" time="46.975">
+<system-out><![CDATA[
+Given login for approving queAns chatgenie..................................passed
+When level one user click on my task for chatginie..........................passed
+And level one user will approve the chat faq by level two user..............passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="Added faq should be displayed in Dms" time="200.302">
+<system-out><![CDATA[
+Given login to chech faq in dms.............................................passed
+When click on dms...........................................................passed
+And click on chatgenie to check faq.........................................passed
+And click on view button to check faq.......................................passed
+Then successfully viewd created faq in DMS..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="downloading chat faq from dms" time="24.601">
+<system-out><![CDATA[
+Given login to download created chatfaq.....................................passed
+When click on dms to download chat faq......................................passed
+And select chatgenie to download the chatfaq................................passed
+And click on download button to download chatfaq............................passed
+Then successfully downloaded the chatfaq....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="deleting chat faq from dms" time="26.371">
+<system-out><![CDATA[
+Given login to delete chatfaq from dms......................................passed
+When click on dms to delete chat faq........................................passed
+And select chatgenie from dms...............................................passed
+And click on delete icon....................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="Verify that error message is displayed if Sub category is not filled" time="35.64">
+<system-out><![CDATA[
+Given login to check error msg when sub cat not filled......................passed
+When click on chat genie to check err msg...................................passed
+And deleberately dont select sub cat field..................................passed
+Then successfully checked the err msg.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="verify close button is working" time="18.031">
+<system-out><![CDATA[
+Given login to check close btn working......................................passed
+When click chatgenie to chk cls btn.........................................passed
+And click on close btn......................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="verify add new btn wrking" time="31.863">
+<failure type="org.openqa.selenium.NoSuchElementException" message="no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;/html/body/modal-container/div/div/div/div[2]/div/app-additional-info/div/form/div[1]/div[1]/div/div/app-dropdown-select-new/ng-select/div/div/div[2]&quot;}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b6c3168ca41dfd2cdfa5375270156c66, findElement {using=xpath, value=/html/body/modal-container/div/div/div/div[2]/div/app-additional-info/div/form/div[1]/div[1]/div/div/app-dropdown-select-new/ng-select/div/div/div[2]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54210}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54210/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b6c3168ca41dfd2cdfa5375270156c66">
+<![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/modal-container/div/div/div/div[2]/div/app-additional-info/div/form/div[1]/div[1]/div/div/app-dropdown-select-new/ng-select/div/div/div[2]"}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b6c3168ca41dfd2cdfa5375270156c66, findElement {using=xpath, value=/html/body/modal-container/div/div/div/div[2]/div/app-additional-info/div/form/div[1]/div[1]/div/div/app-dropdown-select-new/ng-select/div/div/div[2]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54210}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54210/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b6c3168ca41dfd2cdfa5375270156c66
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at StepDefinition.existChatGenieAuto.click_add_new_btn(existChatGenieAuto.java:863)
+	at ✽.click add new btn(file:///C:/Users/User/eclipse-workspace/existingUser/src/test/resources/Features/fChatgenie.feature:65)
+]]>
+</failure>
+<system-out><![CDATA[
+Given login to check add new clickable......................................passed
+When click chat genie to check add new btn..................................passed
+And click add new btn.......................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="Verify that when reviewer Selects revise, the FAQ will be sent back to Person adding FAQ" time="48.35">
+<system-out><![CDATA[
+Given login to revise a chat faq............................................passed
+When click my task to revise................................................passed
+And revise the task.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="Verify that when reviewer Selects revise, the FAQ will be sent back to Person adding FAQ" time="45.464">
+<failure type="org.openqa.selenium.ElementClickInterceptedException" message="element click intercepted: Element &lt;span class=&quot;ng-value-label&quot;&gt;...&lt;/span&gt; is not clickable at point (123, 785). Other element would receive the click: &lt;input aria-autocomplete=&quot;list&quot; type=&quot;text&quot; autocorrect=&quot;off&quot; autocapitalize=&quot;off&quot; autocomplete=&quot;a8fd60bd7679&quot; aria-activedescendant=&quot;a8fd60bd7679-1&quot; aria-controls=&quot;a8fd60bd7679&quot;&gt;
+  (Session info: chrome=138.0.7204.184)
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f0f7bf188e7e848d4f9b61ee3e2bc3d3, clickElement {id=f.4CE2A6A3DD852897A5BDBCF9555A4B95.d.36CC54A6CD1D1BBABB7F71ACCCA963BE.e.513}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52310}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52310/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f0f7bf188e7e848d4f9b61ee3e2bc3d3)] -&gt; xpath: //span[normalize-space()='Approved']]
+Session ID: f0f7bf188e7e848d4f9b61ee3e2bc3d3">
+<![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <span class="ng-value-label">...</span> is not clickable at point (123, 785). Other element would receive the click: <input aria-autocomplete="list" type="text" autocorrect="off" autocapitalize="off" autocomplete="a8fd60bd7679" aria-activedescendant="a8fd60bd7679-1" aria-controls="a8fd60bd7679">
+  (Session info: chrome=138.0.7204.184)
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f0f7bf188e7e848d4f9b61ee3e2bc3d3, clickElement {id=f.4CE2A6A3DD852897A5BDBCF9555A4B95.d.36CC54A6CD1D1BBABB7F71ACCCA963BE.e.513}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52310}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52310/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f0f7bf188e7e848d4f9b61ee3e2bc3d3)] -> xpath: //span[normalize-space()='Approved']]
+Session ID: f0f7bf188e7e848d4f9b61ee3e2bc3d3
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at StepDefinition.existChatGenieAuto.send_back_revised_task_for_approval(existChatGenieAuto.java:1090)
+	at ✽.send back revised task for approval(file:///C:/Users/User/eclipse-workspace/existingUser/src/test/resources/Features/fChatgenie.feature:77)
+]]>
+</failure>
+<system-out><![CDATA[
+Given login to check revised que in my task.................................passed
+When click on my task to check revised que..................................passed
+And send back revised task for approval.....................................failed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="Approver should be able to select refuse the FAQ will be rejected" time="46.607">
+<system-out><![CDATA[
+Given Approver login to reject chat faq.....................................passed
+When click my task to refuse chatque........................................passed
+And select reject dropdown..................................................passed
+Then reject the task........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="Ask a que with que mark in chatgenie copilot" time="40.409">
+<system-out><![CDATA[
+Given user login to ask que in chatgenie copilot............................passed
+When click on make a wish icon..............................................passed
+And type your que in input box..............................................passed
+And verify your answer......................................................passed
+Then successfully verified the ans..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="Ask a que without que mark in chatgenie copilot" time="40.461">
+<failure type="org.openqa.selenium.NoSuchElementException" message="no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//div[@class='htmlCode ng-tns-c59-0 bot-msg ng-star-inserted'])[1]&quot;}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f7b5a5c0acff445fa5fff13596a52069, findElement {using=xpath, value=(//div[@class='htmlCode ng-tns-c59-0 bot-msg ng-star-inserted'])[1]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52468}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52468/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f7b5a5c0acff445fa5fff13596a52069">
+<![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//div[@class='htmlCode ng-tns-c59-0 bot-msg ng-star-inserted'])[1]"}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f7b5a5c0acff445fa5fff13596a52069, findElement {using=xpath, value=(//div[@class='htmlCode ng-tns-c59-0 bot-msg ng-star-inserted'])[1]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52468}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52468/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f7b5a5c0acff445fa5fff13596a52069
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at StepDefinition.existChatGenieAuto.verify_your_answer_for_without_que_mark(existChatGenieAuto.java:1382)
+	at ✽.verify your answer for without que mark(file:///C:/Users/User/eclipse-workspace/existingUser/src/test/resources/Features/fChatgenie.feature:99)
+]]>
+</failure>
+<system-out><![CDATA[
+Given user login to ask que without que mark in chatgenie copilot...........passed
+When click on make a wish icon to check without que mark....................passed
+And type your que without que mark in input box.............................passed
+And verify your answer for without que mark.................................failed
+Then successfully verified the ans for without que mark.....................skipped
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie" name="Ask a que to verify link in chatgenie copilot" time="41.442">
+<system-out><![CDATA[
+Given user login to verify link in chatgenie copilot........................passed
+When click on make a wish icon to check link................................passed
+And type your que in input box to check link................................passed
+And click the link..........................................................passed
+Then successfully verified the link.........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie file upload" name="Successful login with valid credentials for chatgenie file upload" time="112.058">
+<system-out><![CDATA[
+Given login for chatgenie file upload.......................................passed
+When click on file upload chatgenie.........................................passed
+And select cat and subcat for file upload chatgenie.........................passed
+And click on choose file for chatgenie......................................passed
+And click on upload button in chatgenie.....................................passed
+Then successfully uploaded chatgenie file...................................passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie file upload" name="Verify approvar will approve the file upload task of user" time="42.462">
+<system-out><![CDATA[
+Given login of approver to approve file upload task.........................passed
+When click my task to approver chatgenie file upload........................passed
+And select approve dropdown.................................................passed
+And click on complete to approve file upload task for chatgenie.............passed
+]]></system-out>
+</testcase>
+<testcase classname="ChatGenie file upload" name="Verify uploader will view the file in dms" time="158.661">
+<system-out><![CDATA[
+Given login to view uploaded file present in dms............................passed
+When click on dms button to view pdf file...................................passed
+And click on view eys button to view file...................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Access Control" name="Subscriber login and upload file and give access to user" time="80.109">
+<system-out><![CDATA[
+Given Subscriber login and upload handbook pdf file.........................passed
+When upload file for access control.........................................passed
+And Subscriber will give access to one user.................................passed
+And Click on save access control............................................passed
+Then Subcriber has successfully uploaded file and gave access to one user...passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Access Control" name="User login and check if it has got the access" time="224.115">
+<system-out><![CDATA[
+Given user login and click on dms to check access got.......................passed
+When click on dms and view the file.........................................passed
+Then user successfully got the access.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Access Control" name="Subscriber will give access to another user from DMS" time="48.903">
+<system-out><![CDATA[
+Given Subscriber login to give access to another user from dms..............passed
+When Subscriber clicked on dms to give access to another user...............passed
+And Subscriber clicked on ownership button..................................passed
+And Subscriber will give access to another user.............................passed
+Then Subsciber has successfully given access to another user from DMS.......passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Access Control" name="Another user will login to check if he got access" time="32.722">
+<system-out><![CDATA[
+Given Another user login to check if he got access..........................passed
+When Another user click on dms and view the file............................passed
+Then Another user successfully got the access...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Access Control" name="Should be able to give access to multiple users by selecting all users" time="79.439">
+<system-out><![CDATA[
+Given Subscriber login to give access to all users..........................passed
+When Subscriber will try to upload a file and give access to all users......passed
+And click on access controll icon...........................................passed
+And select all users........................................................passed
+Then Subsciber has successfully given access to all user....................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Access Control" name="Should be able to give access based on single department" time="82.017">
+<system-out><![CDATA[
+Given Subscriber login to give access based on single dept..................passed
+When Subscriber will try to upload a file and give access based on single dept.passed
+And click on access controll icon to give access for single dept............passed
+And select single dept......................................................passed
+Then Subsciber has successfully given access to single dept.................passed
+]]></system-out>
+</testcase>
+<testcase classname="Handbook Access Control" name="Verify that by default for access control can be selected" time="68.95">
+<system-out><![CDATA[
+Given Subscriber login to give by default access............................passed
+When upload file to give by default access..................................passed
+Then Subscriber can give by default access..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Bhashini" name="Verify that the copilot is answering in the language selected for Handbook" time="787.141">
+<system-out><![CDATA[
+Given User login and change profile language................................passed
+When click the copilot icon to ask que in selected lang.....................passed
+And User verify the ans.....................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Bhashini" name="Verify asking in english answer should be provided in choosen language" time="43.276">
+<system-out><![CDATA[
+Given login and change your lang............................................passed
+When open copilot and ask handbook que......................................passed
+And verify ans got in choosen lang..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Bhashini" name="Verify asking question in choosen language answer should be provided in choosen language" time="42.475">
+<system-out><![CDATA[
+Given login to ask que in choosen language..................................passed
+When open copilot and ask handbook que in choosen language..................passed
+And verify ans got in choosen lang correctly................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Bhashini" name="verify querying file and check for the answer" time="42.473">
+<system-out><![CDATA[
+Given login to ask que for pdf file.........................................passed
+When open copilot and ask handbook que for pdf file.........................passed
+Then verify ans got properly................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Bhashini" name="verify speaker button gets disabled" time="46.42">
+<system-out><![CDATA[
+Given login and ask que for pdf file and check mike button if getting disabled.passed
+When open copilot and ask handbook que for pdf file and click on mike disable.passed
+And clicked on disable mike.................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Bhashini" name="Ask que for dress code policy" time="43.517">
+<system-out><![CDATA[
+Given login and ask dress code policy que...................................passed
+When click on chaticon for your que.........................................passed
+Then verified user getting response.........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Schedular Report" name="Successful login with valid credentials for schedule report" time="93.353">
+<system-out><![CDATA[
+Given login to schedule a report............................................passed
+When click collabpro process to schedule its report.........................passed
+And click on schedular report...............................................passed
+And fill up the schedular form..............................................passed
+And click on save to schedule a report......................................passed
+Then Report sceduled successfully...........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Schedular Report" name="Successful login with valid credentials for schedule weekely report" time="95.566">
+<system-out><![CDATA[
+Given login to schedule a weekely report....................................passed
+When click collabpro process to schedule its weekely report.................passed
+And click on collabpro schedular report.....................................passed
+And fill up the schedular report form.......................................passed
+And click on save button to schedule a report...............................passed
+Then Report sceduled successfully message should display....................passed
+]]></system-out>
+</testcase>
+<testcase classname="Copilot Question Answering check" name="Successful login with valid credentials copilot questioning" time="45.881">
+<system-out><![CDATA[
+Given login for copilot questioning.........................................passed
+When click on copilot button................................................passed
+And select collabpro from copilot questionning..............................passed
+And type your collabpro question............................................passed
+And check answer got........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Copilot Question Answering check" name="Ask que Display inprogress task" time="403.459">
+<system-out><![CDATA[
+Given login for copilot inprogress task.....................................passed
+When click on copilot button for inprogress task............................passed
+And select collabpro from copilot for inprogress task.......................passed
+And type your collabpro question display inprogress task....................passed
+And check answer got for inprogress task....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Copilot Question Answering check" name="Ask que Display Deepa completed task" time="112.285">
+<system-out><![CDATA[
+Given Deepa login for copilot completed task................................passed
+When click on copilot button for completed task.............................passed
+And select collabpro from copilot for completed task task...................passed
+And type your collabpro question display Deepa completed task...............passed
+And check answer got for Deepa completed task...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Copilot Question Answering check" name="Successful login with valid credentials handbook questioning" time="50.336">
+<system-out><![CDATA[
+Given login for handbook questioning........................................passed
+When click on copilot for handbook questionning.............................passed
+And select handbook from copilot questionning...............................passed
+And type your handbook question.............................................passed
+And check answer got for handbook...........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Copilot Question Answering check" name="Successful login with valid credentials handbook second questioning" time="50.474">
+<system-out><![CDATA[
+Given login for handbook second questioning.................................passed
+When click on copilot for handbook second questionning......................passed
+And select handbook from copilot second questionning........................passed
+And type your handbook second question......................................passed
+And check answer got for handbook second que................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Content Generation" name="Successful login with valid credentials for content Generation" time="160.701">
+<system-out><![CDATA[
+Given level two login for content generation................................passed
+When Click on content generation............................................passed
+And fill up the content generation form.....................................passed
+Then successfully created content generation................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Content Generation" name="Successful login with valid credentials for content Generation approve task" time="45.411">
+<system-out><![CDATA[
+Given level one login for content generation task approval..................passed
+When Click on my task for content generation................................passed
+And Approve and proceed the content generation task.........................passed
+Then successfully approved content generation task..........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Content creation-Video" name="Successful login with valid credentials for content creation-video" time="159.916">
+<system-out><![CDATA[
+Given login for content creation-video......................................passed
+When Click on content creation-video........................................passed
+And fill the form for content creation video................................passed
+Then successfully completed content creation video..........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Content creation-Video" name="Successful login with valid credentials for content creation-video check in my task" time="93.445">
+<system-out><![CDATA[
+Given login for content creation-video to check my task.....................passed
+When Click on my task for video creation....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Campaign Managment" name="Successful login with valid credentials for campaign managment email" time="128.98">
+<system-out><![CDATA[
+Given login for campaign managment..........................................passed
+When Click on campaign managment............................................passed
+And fill the form for campaign managment....................................passed
+Then successfully completed campaign managment..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Campaign Managment" name="Successful login with valid credentials for campaign managment whatsup" time="108.53">
+<system-out><![CDATA[
+Given login for campaign managment whatsup..................................passed
+When Click on my task whatsup...............................................passed
+And click on complete whatsup...............................................passed
+Then successfully completed campaign managment whatup.......................passed
+]]></system-out>
+</testcase>
+<testcase classname="Campaign Managment" name="Try to submit the form without adding any content in the editor and ensure the system shows a relevant error message." time="20.503">
+<system-out><![CDATA[
+Given login and submit cmp form without adding any content..................passed
+When click proceed button...................................................passed
+And check err msg...........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Campaign Managment" name="Try to submit the form without adding any content in the camp email screen" time="24.715">
+<failure type="org.openqa.selenium.NoSuchElementException" message="no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[@title='Email']&quot;}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2daa36dc1162c8ff92c83fbbdefe07d6, findElement {using=xpath, value=//button[@title='Email']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55426}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55426/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2daa36dc1162c8ff92c83fbbdefe07d6">
+<![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//button[@title='Email']"}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2daa36dc1162c8ff92c83fbbdefe07d6, findElement {using=xpath, value=//button[@title='Email']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55426}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55426/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2daa36dc1162c8ff92c83fbbdefe07d6
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at StepDefinition.campaignManagment.login_and_submit_cmp_form_without_adding_any_content_in_camp_email_screen(campaignManagment.java:454)
+	at ✽.login and submit cmp form without adding any content in camp email screen(file:///C:/Users/User/eclipse-workspace/existingUser/src/test/resources/Features/ncampaignManagment.feature:25)
+]]>
+</failure>
+<system-out><![CDATA[
+Given login and submit cmp form without adding any content in camp email screen.failed
+When click complete button in email screen..................................skipped
+And check err msg in camp email screen......................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Campaign Managment" name="Try to submit the lead sreen without selecting any lead" time="25.167">
+<failure type="org.openqa.selenium.NoSuchElementException" message="no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[@title='Email']&quot;}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b0cb0534680182c146025a91c23d38df, findElement {using=xpath, value=//button[@title='Email']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55555}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55555/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b0cb0534680182c146025a91c23d38df">
+<![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//button[@title='Email']"}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b0cb0534680182c146025a91c23d38df, findElement {using=xpath, value=//button[@title='Email']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55555}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55555/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b0cb0534680182c146025a91c23d38df
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at StepDefinition.campaignManagment.login_and_submit_cmp_form_without_adding_any_lead_in_lead_screen(campaignManagment.java:559)
+	at ✽.login and submit cmp form without adding any lead in lead screen(file:///C:/Users/User/eclipse-workspace/existingUser/src/test/resources/Features/ncampaignManagment.feature:31)
+]]>
+</failure>
+<system-out><![CDATA[
+Given login and submit cmp form without adding any lead in lead screen......failed
+When click proceed button in lead screen....................................skipped
+And check err msg in camp lead screen.......................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Campaign Managment" name="Try to submit the camp main screen without feeling mandatory fields" time="25.563">
+<failure type="org.openqa.selenium.NoSuchElementException" message="no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[@title='Email']&quot;}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dd7b3f227dcb520d63cb6b701471f472, findElement {using=xpath, value=//button[@title='Email']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55694}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55694/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dd7b3f227dcb520d63cb6b701471f472">
+<![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//button[@title='Email']"}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dd7b3f227dcb520d63cb6b701471f472, findElement {using=xpath, value=//button[@title='Email']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55694}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55694/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dd7b3f227dcb520d63cb6b701471f472
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at StepDefinition.campaignManagment.login_and_submit_cmp_main_screen_without_feeling_mandatory_fields(campaignManagment.java:709)
+	at ✽.login and submit cmp main screen without feeling mandatory fields(file:///C:/Users/User/eclipse-workspace/existingUser/src/test/resources/Features/ncampaignManagment.feature:37)
+]]>
+</failure>
+<system-out><![CDATA[
+Given login and submit cmp main screen without feeling mandatory fields.....failed
+When click complete button in cam main screen...............................skipped
+And check err msg in camp main screen.......................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="SmartAp" name="Successful login for Subscriber for Idp" time="51.889">
+<system-out><![CDATA[
+Given Subscriber login for Idp..............................................passed
+When click on multiupload genAi.............................................passed
+And click on choose file button for idpprocess..............................passed
+And click on upload file button for idpprocess..............................passed
+Then done with upload file for idpprocess...................................passed
+]]></system-out>
+</testcase>
+<testcase classname="SmartAp" name="Subscriber will extract invoice data" time="47.438">
+<failure type="org.openqa.selenium.ElementNotInteractableException" message="element not interactable
+  (Session info: chrome=138.0.7204.184)
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [891f45abcf536308ea16c6d5db1cbae7, sendKeysToElement {id=f.D8738DD8E83F990B08782B83882EFCFA.d.6B263FAFBBDE0C4A9DA8DD2C221EC6DA.e.498, value=[Ljava.lang.CharSequence;@16b6e5bc}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56250}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56250/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (891f45abcf536308ea16c6d5db1cbae7)] -&gt; id: Vendor_Ledger]
+Session ID: 891f45abcf536308ea16c6d5db1cbae7">
+<![CDATA[org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=138.0.7204.184)
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [891f45abcf536308ea16c6d5db1cbae7, sendKeysToElement {id=f.D8738DD8E83F990B08782B83882EFCFA.d.6B263FAFBBDE0C4A9DA8DD2C221EC6DA.e.498, value=[Ljava.lang.CharSequence;@16b6e5bc}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56250}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56250/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (891f45abcf536308ea16c6d5db1cbae7)] -> id: Vendor_Ledger]
+Session ID: 891f45abcf536308ea16c6d5db1cbae7
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:110)
+	at StepDefinition.smartAp.check_uploaded_invoice_details(smartAp.java:290)
+	at ✽.check uploaded invoice details(file:///C:/Users/User/eclipse-workspace/existingUser/src/test/resources/Features/oidpprocess.feature:16)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Subscriber login for Idp invoice loading..............................passed
+When click on mytask for idpprocess.........................................passed
+And click on view icon for invoice task check...............................passed
+And check uploaded invoice details..........................................failed
+And click on save and continue idp invoice..................................skipped
+Then invoice uploaded successfully..........................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Smart Sales(kanban_board)" name="Verify kanban board to be displayed as microprocess" time="21.833">
+<system-out><![CDATA[
+Given login to check smart sales kanban board process.......................passed
+When click on smart sales canban board......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Smart Sales(kanban_board)" name="Verify when kanban is opened, dropdown options of that related process is displayed" time="33.978">
+<system-out><![CDATA[
+Given login to check smart sales related process is displyed................passed
+When verify that smart sales related process is displayed...................passed
+]]></system-out>
+</testcase>
+<testcase classname="Smart Sales(kanban_board)" name="Verify when dropdown options are clicked all columns are related to the option selected" time="46.558">
+<system-out><![CDATA[
+Given login to select dropdown n all columns are selected for smart sales...passed
+When verify select drowpdown n all columns are selected for smart sales.....passed
+]]></system-out>
+</testcase>
+<testcase classname="Smart Sales(kanban_board)" name="Verify user is able to select BDR option from drowpdown" time="44.27">
+<system-out><![CDATA[
+Given login to check if BDR option can be selected for samrt sales..........passed
+When verify user able to select BDR option from dropdown for smart sales....passed
+]]></system-out>
+</testcase>
+<testcase classname="Smart Sales(kanban_board)" name="Verify user is able to drag and drop task from one column to another" time="59.101">
+<system-out><![CDATA[
+Given login to check drag and drop task in smart sales kanban board.........passed
+When verify user able to drag and drop selected task in smart sales kanban board.passed
+]]></system-out>
+</testcase>
+<testcase classname="Smart Sales(kanban_board)" name="Verify all dropdown fields are listed as options" time="42.4">
+<system-out><![CDATA[
+Given login to check all dropdown fields are listed for smart sales.........passed
+When verify all dropdown fields are listed for smart sales..................passed
+]]></system-out>
+</testcase>
+<testcase classname="Smart Sales(kanban_board)" name="Verify user is able to edit task card" time="63.252">
+<system-out><![CDATA[
+Given login to edit task card from smart sales kanban board.................passed
+When verify task is edited from smart sales kanban..........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Smart Sales(kanban_board)" name="Verify dropdown search functionality filters fields correctly" time="56.585">
+<system-out><![CDATA[
+Given login and check search functionslity in smart sales kanban board......passed
+When verify search functionality in smart sales kanban is working...........passed
+]]></system-out>
+</testcase>
+<testcase classname="Smart Sales(kanban_board)" name="Verify My task, task created by me, My team and My department options are displayed" time="34.599">
+<system-out><![CDATA[
+Given login and check my task task created by me options are displayed for smart sales.passed
+When verify all these options are displayed for smart sales.................passed
+]]></system-out>
+</testcase>
+<testcase classname="Smart Sales(kanban_board)" name="Verify My task, task created by me, My team and My department options when selected columns are displayed for selected options" time="52.725">
+<system-out><![CDATA[
+Given login and select my team option for smart sales.......................passed
+When verify after selecting My Team its related columns are displayed for smart sales.passed
+]]></system-out>
+</testcase>
+<testcase classname="Managment report data check" name="verify downloading managment report" time="29.032">
+<system-out><![CDATA[
+Given login and download  managment report..................................passed
+When download the  managment report report..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Managment report data check" name="verify Pending Tasks Report Details - MyTeam data details" time="33.592">
+<failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for presence of element located by: By.xpath: /html/body/app-root/ui-view/app-root/ui-view/app-web-main-layout/ui-view/app-taxpayer-dashboard/div/div/div[2]/div[2]/div/div/div/app-reports-dashboard/div/div[2]/div/div/div[2]/div[2]/table-chart/div/table (tried for 10 second(s) with 500 milliseconds interval)">
+<![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: /html/body/app-root/ui-view/app-root/ui-view/app-web-main-layout/ui-view/app-taxpayer-dashboard/div/div/div[2]/div[2]/div/div/div/app-reports-dashboard/div/div[2]/div/div/div[2]/div[2]/table-chart/div/table (tried for 10 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at StepDefinition.managmentReport.verify_the_data_details(managmentReport.java:140)
+	at ✽.verify the data details(file:///C:/Users/User/eclipse-workspace/existingUser/src/test/resources/Features/qmanagmentReport.feature:11)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/app-root/ui-view/app-root/ui-view/app-web-main-layout/ui-view/app-taxpayer-dashboard/div/div/div[2]/div[2]/div/div/div/app-reports-dashboard/div/div[2]/div/div/div[2]/div[2]/table-chart/div/table"}
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [aeff38a8d9fadcb55417341945bd05e2, findElement {using=xpath, value=/html/body/app-root/ui-view/app-root/ui-view/app-web-main-layout/ui-view/app-taxpayer-dashboard/div/div/div[2]/div[2]/div/div/div/app-reports-dashboard/div/div[2]/div/div/div[2]/div[2]/table-chart/div/table}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Windows\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58520}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58520/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: aeff38a8d9fadcb55417341945bd05e2
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:171)
+	at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:168)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	at StepDefinition.managmentReport.verify_the_data_details(managmentReport.java:140)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:81)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:53)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.lambda$run$0(PickleRunners.java:151)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:148)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:144)
+	at io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:28)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at io.cucumber.junit.FeatureRunner.run(FeatureRunner.java:137)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:196)
+	at io.cucumber.junit.Cucumber.runChild(Cucumber.java:89)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runFeatures$6(CucumberExecutionContext.java:147)
+	at io.cucumber.core.runtime.CucumberExecutionContext.execute(CucumberExecutionContext.java:162)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runFeatures(CucumberExecutionContext.java:145)
+	at io.cucumber.junit.Cucumber$StartAndFinishTestRun.evaluate(Cucumber.java:226)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+	at org.junit.vintage.engine.execution.RunnerExecutor.execute(RunnerExecutor.java:42)
+	at org.junit.vintage.engine.VintageTestEngine.executeAllChildren(VintageTestEngine.java:80)
+	at org.junit.vintage.engine.VintageTestEngine.execute(VintageTestEngine.java:72)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.lambda$execute$1(JUnitPlatformProvider.java:191)
+	at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:186)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:118)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+</failure>
+<system-out><![CDATA[
+Given login and check Pending Tasks Report Details-MyTeam data details......passed
+When verify the data details................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="bulk upload collabpro and smart sales" name="Verify that the Excel template is downloadable" time="35.73">
+<system-out><![CDATA[
+Given login for bulk upload template download...............................passed
+When click on download sheet................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="bulk upload collabpro and smart sales" name="Upload a file provided template." time="67.954">
+<system-out><![CDATA[
+Given login for bulk upload csv file........................................passed
+When click on upload feeled sheet...........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="bulk upload collabpro and smart sales" name="check the uploaded file" time="35.933">
+<system-out><![CDATA[
+Given login to check uploaded file..........................................passed
+When check uploaded bulk file...............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="bulk upload collabpro and smart sales" name="check the uploaded file task in my task" time="62.812">
+<system-out><![CDATA[
+Given login to check uploaded file task in my task..........................passed
+When check uploaded bulk file task in my task...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="bulk upload collabpro and smart sales" name="Verify that an empty template does not upload successfully" time="45.94">
+<system-out><![CDATA[
+Given login to check empty template upload fail.............................passed
+When empty template should be failed to upload..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="bulk upload collabpro and smart sales" name="Verify invalid Excel sheet names throw errors during upload" time="46.243">
+<system-out><![CDATA[
+Given login to check invalid excel sheet name template upload fail..........passed
+When invalid sheet name template should be failed to upload.................passed
+]]></system-out>
+</testcase>
+<testcase classname="bulk upload collabpro and smart sales" name="Verify that system shows number of successful and failed rows" time="29.79">
+<system-out><![CDATA[
+Given login n check number of successfull n failed rows.....................passed
+When Verify number of successfull n failed rows.............................passed
+]]></system-out>
+</testcase>
+<testcase classname="bulk upload collabpro and smart sales" name="Verify that the Excel template is downloadable in smart sales" time="38.741">
+<system-out><![CDATA[
+Given login for bulk upload template download smart sales...................passed
+When click on download sheet smart sales....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="bulk upload collabpro and smart sales" name="Upload a file provided template smart sales" time="78.893">
+<system-out><![CDATA[
+Given login for bulk upload csv file smart sales............................passed
+When click on upload feeled sheet smart sales...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="bulk upload collabpro and smart sales" name="check the uploaded file smart sales" time="41.741">
+<system-out><![CDATA[
+Given login to check uploaded file smart sales..............................passed
+When check uploaded bulk file smart sales...................................passed
+]]></system-out>
+</testcase>
+<testcase classname="bulk upload collabpro and smart sales" name="check the uploaded file task in my task smart sales" time="54.972">
+<failure type="org.junit.ComparisonFailure" message="expected:&lt;[Automation]&gt; but was:&lt;[]&gt;">
+<![CDATA[org.junit.ComparisonFailure: expected:<[Automation]> but was:<[]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at StepDefinition.collabprosmartsalesbulkupload.check_uploaded_bulk_file_task_in_my_task_smart_sales(collabprosmartsalesbulkupload.java:773)
+	at ✽.check uploaded bulk file task in my task smart sales(file:///C:/Users/User/eclipse-workspace/existingUser/src/test/resources/Features/rbulkupload.feature:58)
+]]>
+</failure>
+<system-out><![CDATA[
+Given login to check uploaded file task in my task smart sales..............passed
+When check uploaded bulk file task in my task smart sales...................failed
+]]></system-out>
+</testcase>
+<testcase classname="bulk upload collabpro and smart sales" name="Verify that system shows number of successful and failed rows" time="42.383">
+<system-out><![CDATA[
+Given login n check number of successfull n failed rows smart sales.........passed
+When Verify number of successfull n failed rows smart sales.................passed
+]]></system-out>
+</testcase>
+</testsuite>
